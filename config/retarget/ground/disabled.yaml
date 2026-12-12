@@ -1,0 +1,5 @@
+defaults:
+  - enabled
+  - _self_
+
+enabled: false

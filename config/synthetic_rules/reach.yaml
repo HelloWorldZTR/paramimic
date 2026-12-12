@@ -1,0 +1,28 @@
+rules:
+  maximum_left_wrist_above_root_m: 0.25
+  minimum_frames: 15
+  maximum_frames: 60
+  hold_frames: 5
+  maximum_hold_span_m: 0.06
+  maximum_hold_speed_m_s: 0.35
+  minimum_wrist_displacement_m: 0.05
+  maximum_root_excursion_m: 0.12
+  maximum_foot_excursion_m: 0.14
+  # Z-up world ground is zero; at least one toe must remain within 5 cm.
+  maximum_both_feet_height_m: 0.05
+  maximum_torso_tilt_rad: 0.45
+  maximum_left_wrist_displacement_m: 0.18
+  maximum_heading_span_deg: 20
+
+# Synthetic-only approach/hold phase checks. Low XYZ targets remain allowed.
+generated:
+  preparation_frames: 3
+  hold_frames: 8
+  maximum_preparation_speed_m_s: 0.20
+  maximum_hold_span_m: 0.035
+  maximum_hold_speed_m_s: 0.15
+  minimum_target_departure_m: 0.12
+  minimum_departure_gain_m: 0.08
+  maximum_departure_overshoot_m: 0.04
+  minimum_progress_fraction: 0.85
+  minimum_path_efficiency: 0.65

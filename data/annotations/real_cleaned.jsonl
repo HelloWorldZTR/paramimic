@@ -1,0 +1,1207 @@
+{"source": "ACCAD/Female1Walking_c3d/B5 - walk backwards_poses.npz", "start_frame": 49, "stop_frame": 99, "task": "back_walk"}
+{"source": "ACCAD/Female1Walking_c3d/B5 - walk backwards_poses.npz", "start_frame": 99, "stop_frame": 189, "task": "back_walk"}
+{"source": "ACCAD/Male1Walking_c3d/Walk B4 - Stand to Walk Back_poses.npz", "start_frame": 172, "stop_frame": 218, "task": "back_walk"}
+{"source": "ACCAD/Male2Walking_c3d/B4 - Stand to Walk backwards_poses.npz", "start_frame": 18, "stop_frame": 92, "task": "back_walk"}
+{"source": "ACCAD/Male2Walking_c3d/B5 -  Walk backwards_poses.npz", "start_frame": 19, "stop_frame": 84, "task": "back_walk"}
+{"source": "ACCAD/Male2Walking_c3d/B5 -  Walk backwards_poses.npz", "start_frame": 84, "stop_frame": 149, "task": "back_walk"}
+{"source": "CMU/106/106_31_poses.npz", "start_frame": 10, "stop_frame": 75, "task": "back_walk"}
+{"source": "CMU/106/106_31_poses.npz", "start_frame": 129, "stop_frame": 179, "task": "back_walk"}
+{"source": "CMU/113/113_01_poses.npz", "start_frame": 19, "stop_frame": 79, "task": "back_walk"}
+{"source": "CMU/136/136_25_poses.npz", "start_frame": 50, "stop_frame": 105, "task": "back_walk"}
+{"source": "CMU/136/136_25_poses.npz", "start_frame": 165, "stop_frame": 235, "task": "back_walk"}
+{"source": "CMU/136/136_26_poses.npz", "start_frame": 77, "stop_frame": 147, "task": "back_walk"}
+{"source": "CMU/136/136_26_poses.npz", "start_frame": 152, "stop_frame": 217, "task": "back_walk"}
+{"source": "CMU/136/136_29_poses.npz", "start_frame": 139, "stop_frame": 184, "task": "back_walk"}
+{"source": "CMU/141/141_31_poses.npz", "start_frame": 10, "stop_frame": 75, "task": "back_walk"}
+{"source": "CMU/141/141_31_poses.npz", "start_frame": 129, "stop_frame": 179, "task": "back_walk"}
+{"source": "KIT/10/WalkingStraightBackwards01_poses.npz", "start_frame": 10, "stop_frame": 50, "task": "back_walk"}
+{"source": "KIT/10/WalkingStraightBackwards05_poses.npz", "start_frame": 36, "stop_frame": 81, "task": "back_walk"}
+{"source": "KIT/11/WalkingStraightBackwards01_1_poses.npz", "start_frame": 46, "stop_frame": 86, "task": "back_walk"}
+{"source": "KIT/11/WalkingStraightBackwards02_1_poses.npz", "start_frame": 40, "stop_frame": 85, "task": "back_walk"}
+{"source": "KIT/11/WalkingStraightBackwards05_1_poses.npz", "start_frame": 100, "stop_frame": 140, "task": "back_walk"}
+{"source": "KIT/11/WalkingStraightBackwards10_poses.npz", "start_frame": 43, "stop_frame": 88, "task": "back_walk"}
+{"source": "KIT/12/WalkingStraightBackwards04_poses.npz", "start_frame": 51, "stop_frame": 91, "task": "back_walk"}
+{"source": "KIT/12/WalkingStraightBackwards06_poses.npz", "start_frame": 45, "stop_frame": 90, "task": "back_walk"}
+{"source": "KIT/12/WalkingStraightBackwards07_poses.npz", "start_frame": 44, "stop_frame": 89, "task": "back_walk"}
+{"source": "KIT/12/WalkingStraightBackwards09_poses.npz", "start_frame": 39, "stop_frame": 84, "task": "back_walk"}
+{"source": "KIT/4/WalkingStraightBackwards04_poses.npz", "start_frame": 49, "stop_frame": 89, "task": "back_walk"}
+{"source": "KIT/7/WalkingStraightBackwards01_poses.npz", "start_frame": 42, "stop_frame": 82, "task": "back_walk"}
+{"source": "KIT/7/WalkingStraightBackwards04_poses.npz", "start_frame": 40, "stop_frame": 80, "task": "back_walk"}
+{"source": "KIT/7/WalkingStraightBackwards06_poses.npz", "start_frame": 35, "stop_frame": 75, "task": "back_walk"}
+{"source": "KIT/7/WalkingStraightBackwards08_poses.npz", "start_frame": 35, "stop_frame": 75, "task": "back_walk"}
+{"source": "KIT/7/WalkingStraightBackwards09_poses.npz", "start_frame": 38, "stop_frame": 83, "task": "back_walk"}
+{"source": "KIT/9/WalkingStraightBackwards07_poses.npz", "start_frame": 34, "stop_frame": 84, "task": "back_walk"}
+{"source": "MPI_HDM05/bk/HDM_bk_01-01_02_120_poses.npz", "start_frame": 412, "stop_frame": 457, "task": "back_walk"}
+{"source": "MPI_HDM05/bk/HDM_bk_01-01_03_120_poses.npz", "start_frame": 373, "stop_frame": 423, "task": "back_walk"}
+{"source": "MPI_HDM05/dg/HDM_dg_01-01_03_120_poses.npz", "start_frame": 327, "stop_frame": 367, "task": "back_walk"}
+{"source": "MPI_HDM05/dg/HDM_dg_01-01_04_120_poses.npz", "start_frame": 307, "stop_frame": 372, "task": "back_walk"}
+{"source": "MPI_HDM05/mm/HDM_mm_01-01_01_120_poses.npz", "start_frame": 348, "stop_frame": 400, "task": "back_walk"}
+{"source": "TotalCapture/s2/walking3_poses.npz", "start_frame": 251, "stop_frame": 291, "task": "back_walk"}
+{"source": "Transitions_mocap/mazen_c3d/kick_walk_poses.npz", "start_frame": 92, "stop_frame": 132, "task": "back_walk"}
+{"source": "KIT/11/WalkingStraightBackwards09_1_poses.npz", "start_frame": 39, "stop_frame": 89, "task": "back_walk"}
+{"source": "KIT/12/WalkingStraightBackwards02_poses.npz", "start_frame": 47, "stop_frame": 92, "task": "back_walk"}
+{"source": "KIT/12/WalkingStraightBackwards03_poses.npz", "start_frame": 42, "stop_frame": 87, "task": "back_walk"}
+{"source": "KIT/6/WalkingStraightBackwards06_poses.npz", "start_frame": 44, "stop_frame": 84, "task": "back_walk"}
+{"source": "MPI_HDM05/mm/HDM_mm_01-01_03_120_poses.npz", "start_frame": 304, "stop_frame": 354, "task": "back_walk"}
+{"source": "MPI_HDM05/tr/HDM_tr_01-01_03_120_poses.npz", "start_frame": 320, "stop_frame": 370, "task": "back_walk"}
+{"source": "CMU/111/111_02_poses.npz", "start_frame": 18, "stop_frame": 60, "task": "bow"}
+{"source": "CMU/80/80_57_poses.npz", "start_frame": 92, "stop_frame": 126, "task": "bow"}
+{"source": "CMU/80/80_57_poses.npz", "start_frame": 206, "stop_frame": 257, "task": "bow"}
+{"source": "EKUT/300/PushStandTrans_02_poses.npz", "start_frame": 56, "stop_frame": 123, "task": "bow"}
+{"source": "Eyes_Japan_Dataset/kanno/greeting-07-bow-kanno_poses.npz", "start_frame": 88, "stop_frame": 109, "task": "bow"}
+{"source": "Eyes_Japan_Dataset/kanno/greeting-07-bow-kanno_poses.npz", "start_frame": 133, "stop_frame": 167, "task": "bow"}
+{"source": "Eyes_Japan_Dataset/kanno/greeting-07-bow-kanno_poses.npz", "start_frame": 280, "stop_frame": 300, "task": "bow"}
+{"source": "Eyes_Japan_Dataset/kanno/greeting-07-bow-kanno_poses.npz", "start_frame": 354, "stop_frame": 386, "task": "bow"}
+{"source": "Eyes_Japan_Dataset/kanno/greeting-07-bow-kanno_poses.npz", "start_frame": 550, "stop_frame": 577, "task": "bow"}
+{"source": "Eyes_Japan_Dataset/kawaguchi/greeting-08-shakehands-kawaguchi_poses.npz", "start_frame": 364, "stop_frame": 389, "task": "bow"}
+{"source": "Eyes_Japan_Dataset/kudo/gesture_etc-13-juggling imaginary-kudo_poses.npz", "start_frame": 106, "stop_frame": 158, "task": "bow"}
+{"source": "Eyes_Japan_Dataset/kudo/gesture_etc-13-juggling imaginary-kudo_poses.npz", "start_frame": 200, "stop_frame": 230, "task": "bow"}
+{"source": "Eyes_Japan_Dataset/kudo/gesture_etc-13-juggling imaginary-kudo_poses.npz", "start_frame": 387, "stop_frame": 421, "task": "bow"}
+{"source": "Eyes_Japan_Dataset/kudo/gesture_etc-13-juggling imaginary-kudo_poses.npz", "start_frame": 432, "stop_frame": 479, "task": "bow"}
+{"source": "KIT/3/bow_deep02_poses.npz", "start_frame": 22, "stop_frame": 90, "task": "bow"}
+{"source": "KIT/3/bow_slight01_poses.npz", "start_frame": 18, "stop_frame": 55, "task": "bow"}
+{"source": "KIT/3/bow_slight02_poses.npz", "start_frame": 18, "stop_frame": 50, "task": "bow"}
+{"source": "KIT/3/bow_slight03_poses.npz", "start_frame": 25, "stop_frame": 62, "task": "bow"}
+{"source": "KIT/3/bow_slight04_poses.npz", "start_frame": 16, "stop_frame": 51, "task": "bow"}
+{"source": "KIT/3/bow_slight05_poses.npz", "start_frame": 23, "stop_frame": 60, "task": "bow"}
+{"source": "KIT/572/bow_deep01_poses.npz", "start_frame": 11, "stop_frame": 59, "task": "bow"}
+{"source": "KIT/572/bow_slight01_poses.npz", "start_frame": 34, "stop_frame": 61, "task": "bow"}
+{"source": "ACCAD/Male2Running_c3d/C3 - run_poses.npz", "start_frame": 0, "stop_frame": 49, "task": "jog"}
+{"source": "BMLmovi/Subject_6_F_MoSh/Subject_6_F_19_poses.npz", "start_frame": 63, "stop_frame": 104, "task": "jog"}
+{"source": "BioMotionLab_NTroje/rub102/0030_scamper_poses.npz", "start_frame": 128, "stop_frame": 174, "task": "jog"}
+{"source": "MPI_HDM05/bk/HDM_bk_01-03_03_120_poses.npz", "start_frame": 420, "stop_frame": 464, "task": "jog"}
+{"source": "MPI_HDM05/bk/HDM_bk_01-04_03_120_poses.npz", "start_frame": 194, "stop_frame": 243, "task": "jog"}
+{"source": "MPI_HDM05/bk/HDM_bk_01-04_03_120_poses.npz", "start_frame": 842, "stop_frame": 883, "task": "jog"}
+{"source": "MPI_HDM05/bk/HDM_bk_05-03_03_120_poses.npz", "start_frame": 365, "stop_frame": 416, "task": "jog"}
+{"source": "MPI_HDM05/dg/HDM_dg_01-03_02_120_poses.npz", "start_frame": 284, "stop_frame": 326, "task": "jog"}
+{"source": "MPI_HDM05/mm/HDM_mm_01-03_02_120_poses.npz", "start_frame": 335, "stop_frame": 375, "task": "jog"}
+{"source": "CMU/113/113_07_poses.npz", "start_frame": 16, "stop_frame": 67, "task": "jog"}
+{"source": "MPI_HDM05/mm/HDM_mm_01-03_01_120_poses.npz", "start_frame": 314, "stop_frame": 362, "task": "jog"}
+{"source": "BMLmovi/Subject_12_F_MoSh/Subject_12_F_19_poses.npz", "start_frame": 62, "stop_frame": 118, "task": "jump"}
+{"source": "BMLmovi/Subject_15_F_MoSh/Subject_15_F_5_poses.npz", "start_frame": 2, "stop_frame": 30, "task": "jump"}
+{"source": "BMLmovi/Subject_22_F_MoSh/Subject_22_F_4_poses.npz", "start_frame": 0, "stop_frame": 42, "task": "jump"}
+{"source": "BMLmovi/Subject_23_F_MoSh/Subject_23_F_10_poses.npz", "start_frame": 0, "stop_frame": 49, "task": "jump"}
+{"source": "BMLmovi/Subject_25_F_MoSh/Subject_25_F_19_poses.npz", "start_frame": 3, "stop_frame": 44, "task": "jump"}
+{"source": "BMLmovi/Subject_67_F_MoSh/Subject_67_F_12_poses.npz", "start_frame": 3, "stop_frame": 53, "task": "jump"}
+{"source": "BMLmovi/Subject_73_F_MoSh/Subject_73_F_12_poses.npz", "start_frame": 7, "stop_frame": 63, "task": "jump"}
+{"source": "BMLmovi/Subject_88_F_MoSh/Subject_88_F_5_poses.npz", "start_frame": 10, "stop_frame": 63, "task": "jump"}
+{"source": "BMLmovi/Subject_90_F_MoSh/Subject_90_F_5_poses.npz", "start_frame": 45, "stop_frame": 89, "task": "jump"}
+{"source": "BioMotionLab_NTroje/rub022/0027_jumping1_poses.npz", "start_frame": 9, "stop_frame": 65, "task": "jump"}
+{"source": "BioMotionLab_NTroje/rub026/0029_jumping2_poses.npz", "start_frame": 16, "stop_frame": 70, "task": "jump"}
+{"source": "BioMotionLab_NTroje/rub043/0027_jumping1_poses.npz", "start_frame": 10, "stop_frame": 68, "task": "jump"}
+{"source": "BioMotionLab_NTroje/rub050/0029_jumping2_poses.npz", "start_frame": 16, "stop_frame": 69, "task": "jump"}
+{"source": "BioMotionLab_NTroje/rub054/0028_jumping1_poses.npz", "start_frame": 11, "stop_frame": 66, "task": "jump"}
+{"source": "BioMotionLab_NTroje/rub057/0027_jumping1_poses.npz", "start_frame": 19, "stop_frame": 67, "task": "jump"}
+{"source": "BioMotionLab_NTroje/rub066/0028_jumping2_poses.npz", "start_frame": 13, "stop_frame": 58, "task": "jump"}
+{"source": "BioMotionLab_NTroje/rub070/0028_jumping1_poses.npz", "start_frame": 13, "stop_frame": 64, "task": "jump"}
+{"source": "BioMotionLab_NTroje/rub072/0028_jumping1_poses.npz", "start_frame": 22, "stop_frame": 69, "task": "jump"}
+{"source": "BioMotionLab_NTroje/rub074/0029_jumping2_poses.npz", "start_frame": 9, "stop_frame": 69, "task": "jump"}
+{"source": "BioMotionLab_NTroje/rub089/0029_jumping2_poses.npz", "start_frame": 29, "stop_frame": 95, "task": "jump"}
+{"source": "BioMotionLab_NTroje/rub093/0029_jumping2_poses.npz", "start_frame": 0, "stop_frame": 64, "task": "jump"}
+{"source": "BioMotionLab_NTroje/rub101/0028_jumping2_poses.npz", "start_frame": 38, "stop_frame": 94, "task": "jump"}
+{"source": "BioMotionLab_NTroje/rub103/0029_jumping2_poses.npz", "start_frame": 31, "stop_frame": 71, "task": "jump"}
+{"source": "BioMotionLab_NTroje/rub109/0029_jumping2_poses.npz", "start_frame": 1, "stop_frame": 63, "task": "jump"}
+{"source": "CMU/13/13_40_poses.npz", "start_frame": 3, "stop_frame": 53, "task": "jump"}
+{"source": "DFaust_67/50025/50025_light_hopping_loose_poses.npz", "start_frame": 0, "stop_frame": 28, "task": "jump"}
+{"source": "Eyes_Japan_Dataset/takiguchi/jump-01-normal-takiguchi_poses.npz", "start_frame": 375, "stop_frame": 439, "task": "jump"}
+{"source": "KIT/3/jump_up02_poses.npz", "start_frame": 7, "stop_frame": 59, "task": "jump"}
+{"source": "KIT/3/jump_up03_poses.npz", "start_frame": 4, "stop_frame": 56, "task": "jump"}
+{"source": "KIT/3/jump_up05_poses.npz", "start_frame": 0, "stop_frame": 52, "task": "jump"}
+{"source": "KIT/425/push_from_behind_03_poses.npz", "start_frame": 1, "stop_frame": 63, "task": "jump"}
+{"source": "KIT/425/push_from_the_right_side_04_poses.npz", "start_frame": 0, "stop_frame": 54, "task": "jump"}
+{"source": "KIT/425/push_from_the_right_side_11_poses.npz", "start_frame": 0, "stop_frame": 50, "task": "jump"}
+{"source": "KIT/425/push_from_the_right_side_12_poses.npz", "start_frame": 0, "stop_frame": 49, "task": "jump"}
+{"source": "KIT/425/walking_02_poses.npz", "start_frame": 0, "stop_frame": 32, "task": "jump"}
+{"source": "KIT/425/walking_04_poses.npz", "start_frame": 1, "stop_frame": 32, "task": "jump"}
+{"source": "KIT/572/jump_up01_poses.npz", "start_frame": 28, "stop_frame": 79, "task": "jump"}
+{"source": "KIT/572/jump_up02_poses.npz", "start_frame": 36, "stop_frame": 93, "task": "jump"}
+{"source": "KIT/572/jump_up03_poses.npz", "start_frame": 48, "stop_frame": 103, "task": "jump"}
+{"source": "KIT/572/jump_up04_poses.npz", "start_frame": 46, "stop_frame": 100, "task": "jump"}
+{"source": "BMLmovi/Subject_36_F_MoSh/Subject_36_F_5_poses.npz", "start_frame": 4, "stop_frame": 34, "task": "jump"}
+{"source": "BMLmovi/Subject_42_F_MoSh/Subject_42_F_17_poses.npz", "start_frame": 6, "stop_frame": 44, "task": "jump"}
+{"source": "BMLmovi/Subject_80_F_MoSh/Subject_80_F_10_poses.npz", "start_frame": 8, "stop_frame": 61, "task": "jump"}
+{"source": "BioMotionLab_NTroje/rub025/0029_scamper_poses.npz", "start_frame": 0, "stop_frame": 53, "task": "jump"}
+{"source": "BioMotionLab_NTroje/rub029/0028_jumping1_poses.npz", "start_frame": 13, "stop_frame": 60, "task": "jump"}
+{"source": "BioMotionLab_NTroje/rub045/0029_jumping1_poses.npz", "start_frame": 14, "stop_frame": 66, "task": "jump"}
+{"source": "BioMotionLab_NTroje/rub109/0028_jumping1_poses.npz", "start_frame": 1, "stop_frame": 60, "task": "jump"}
+{"source": "BMLmovi/Subject_21_F_MoSh/Subject_21_F_21_poses.npz", "start_frame": 11, "stop_frame": 40, "task": "kick"}
+{"source": "BMLmovi/Subject_29_F_MoSh/Subject_29_F_20_poses.npz", "start_frame": 14, "stop_frame": 42, "task": "kick"}
+{"source": "BMLmovi/Subject_54_F_MoSh/Subject_54_F_18_poses.npz", "start_frame": 19, "stop_frame": 58, "task": "kick"}
+{"source": "BMLmovi/Subject_60_F_MoSh/Subject_60_F_18_poses.npz", "start_frame": 17, "stop_frame": 47, "task": "kick"}
+{"source": "BMLmovi/Subject_77_F_MoSh/Subject_77_F_4_poses.npz", "start_frame": 11, "stop_frame": 36, "task": "kick"}
+{"source": "BMLmovi/Subject_83_F_MoSh/Subject_83_F_17_poses.npz", "start_frame": 14, "stop_frame": 35, "task": "kick"}
+{"source": "BMLmovi/Subject_9_F_MoSh/Subject_9_F_16_poses.npz", "start_frame": 0, "stop_frame": 65, "task": "kick"}
+{"source": "BioMotionLab_NTroje/rub038/0031_rom_poses.npz", "start_frame": 1014, "stop_frame": 1037, "task": "kick"}
+{"source": "BioMotionLab_NTroje/rub038/0031_rom_poses.npz", "start_frame": 1036, "stop_frame": 1058, "task": "kick"}
+{"source": "BioMotionLab_NTroje/rub038/0031_rom_poses.npz", "start_frame": 1057, "stop_frame": 1080, "task": "kick"}
+{"source": "BioMotionLab_NTroje/rub038/0031_rom_poses.npz", "start_frame": 1107, "stop_frame": 1135, "task": "kick"}
+{"source": "BioMotionLab_NTroje/rub049/0023_kicking1_poses.npz", "start_frame": 31, "stop_frame": 48, "task": "kick"}
+{"source": "BioMotionLab_NTroje/rub057/0030_rom_poses.npz", "start_frame": 1556, "stop_frame": 1584, "task": "kick"}
+{"source": "BioMotionLab_NTroje/rub057/0030_rom_poses.npz", "start_frame": 1583, "stop_frame": 1608, "task": "kick"}
+{"source": "BioMotionLab_NTroje/rub068/0025_kicking1_poses.npz", "start_frame": 0, "stop_frame": 53, "task": "kick"}
+{"source": "BioMotionLab_NTroje/rub072/0025_kicking1_poses.npz", "start_frame": 20, "stop_frame": 40, "task": "kick"}
+{"source": "BioMotionLab_NTroje/rub072/0026_kicking2_poses.npz", "start_frame": 25, "stop_frame": 42, "task": "kick"}
+{"source": "BioMotionLab_NTroje/rub076/0025_kicking1_poses.npz", "start_frame": 26, "stop_frame": 46, "task": "kick"}
+{"source": "BioMotionLab_NTroje/rub076/0026_kicking2_poses.npz", "start_frame": 34, "stop_frame": 54, "task": "kick"}
+{"source": "BioMotionLab_NTroje/rub085/0025_kicking1_poses.npz", "start_frame": 72, "stop_frame": 103, "task": "kick"}
+{"source": "BioMotionLab_NTroje/rub093/0026_kicking2_poses.npz", "start_frame": 35, "stop_frame": 58, "task": "kick"}
+{"source": "CMU/141/141_15_poses.npz", "start_frame": 179, "stop_frame": 200, "task": "kick"}
+{"source": "CMU/141/141_15_poses.npz", "start_frame": 199, "stop_frame": 220, "task": "kick"}
+{"source": "CMU/141/141_15_poses.npz", "start_frame": 240, "stop_frame": 258, "task": "kick"}
+{"source": "CMU/144/144_05_poses.npz", "start_frame": 264, "stop_frame": 284, "task": "kick"}
+{"source": "CMU/86/86_01_poses.npz", "start_frame": 594, "stop_frame": 619, "task": "kick"}
+{"source": "CMU/86/86_01_poses.npz", "start_frame": 643, "stop_frame": 672, "task": "kick"}
+{"source": "MPI_HDM05/bk/HDM_bk_03-02_01_120_poses.npz", "start_frame": 95, "stop_frame": 120, "task": "kick"}
+{"source": "BMLmovi/Subject_15_F_MoSh/Subject_15_F_6_poses.npz", "start_frame": 10, "stop_frame": 51, "task": "march"}
+{"source": "BMLmovi/Subject_17_F_MoSh/Subject_17_F_6_poses.npz", "start_frame": 4, "stop_frame": 67, "task": "march"}
+{"source": "BMLmovi/Subject_20_F_MoSh/Subject_20_F_8_poses.npz", "start_frame": 3, "stop_frame": 67, "task": "march"}
+{"source": "BMLmovi/Subject_22_F_MoSh/Subject_22_F_5_poses.npz", "start_frame": 9, "stop_frame": 54, "task": "march"}
+{"source": "BMLmovi/Subject_25_F_MoSh/Subject_25_F_8_poses.npz", "start_frame": 10, "stop_frame": 69, "task": "march"}
+{"source": "BMLmovi/Subject_29_F_MoSh/Subject_29_F_14_poses.npz", "start_frame": 8, "stop_frame": 61, "task": "march"}
+{"source": "BMLmovi/Subject_32_F_MoSh/Subject_32_F_6_poses.npz", "start_frame": 10, "stop_frame": 84, "task": "march"}
+{"source": "BMLmovi/Subject_33_F_MoSh/Subject_33_F_1_poses.npz", "start_frame": 19, "stop_frame": 59, "task": "march"}
+{"source": "BMLmovi/Subject_37_F_MoSh/Subject_37_F_5_poses.npz", "start_frame": 9, "stop_frame": 85, "task": "march"}
+{"source": "BMLmovi/Subject_3_F_MoSh/Subject_3_F_6_poses.npz", "start_frame": 1, "stop_frame": 51, "task": "march"}
+{"source": "BMLmovi/Subject_50_F_MoSh/Subject_50_F_18_poses.npz", "start_frame": 15, "stop_frame": 63, "task": "march"}
+{"source": "BMLmovi/Subject_55_F_MoSh/Subject_55_F_19_poses.npz", "start_frame": 12, "stop_frame": 77, "task": "march"}
+{"source": "BMLmovi/Subject_68_F_MoSh/Subject_68_F_7_poses.npz", "start_frame": 9, "stop_frame": 63, "task": "march"}
+{"source": "BMLmovi/Subject_6_F_MoSh/Subject_6_F_5_poses.npz", "start_frame": 0, "stop_frame": 69, "task": "march"}
+{"source": "BMLmovi/Subject_71_F_MoSh/Subject_71_F_7_poses.npz", "start_frame": 11, "stop_frame": 60, "task": "march"}
+{"source": "BMLmovi/Subject_74_F_MoSh/Subject_74_F_6_poses.npz", "start_frame": 13, "stop_frame": 68, "task": "march"}
+{"source": "BMLmovi/Subject_75_F_MoSh/Subject_75_F_20_poses.npz", "start_frame": 11, "stop_frame": 81, "task": "march"}
+{"source": "BMLmovi/Subject_82_F_MoSh/Subject_82_F_6_poses.npz", "start_frame": 12, "stop_frame": 71, "task": "march"}
+{"source": "BMLmovi/Subject_84_F_MoSh/Subject_84_F_10_poses.npz", "start_frame": 10, "stop_frame": 64, "task": "march"}
+{"source": "BMLmovi/Subject_86_F_MoSh/Subject_86_F_16_poses.npz", "start_frame": 15, "stop_frame": 69, "task": "march"}
+{"source": "BMLmovi/Subject_88_F_MoSh/Subject_88_F_6_poses.npz", "start_frame": 13, "stop_frame": 66, "task": "march"}
+{"source": "CMU/13/13_30_poses.npz", "start_frame": 330, "stop_frame": 393, "task": "march"}
+{"source": "DFaust_67/50002/50002_running_on_spot_poses.npz", "start_frame": 12, "stop_frame": 55, "task": "march"}
+{"source": "DFaust_67/50002/50002_running_on_spot_poses.npz", "start_frame": 55, "stop_frame": 110, "task": "march"}
+{"source": "DFaust_67/50022/50022_running_on_spot_poses.npz", "start_frame": 6, "stop_frame": 88, "task": "march"}
+{"source": "DFaust_67/50026/50026_running_on_spot_poses.npz", "start_frame": 2, "stop_frame": 66, "task": "march"}
+{"source": "DFaust_67/50027/50027_running_on_spot_poses.npz", "start_frame": 14, "stop_frame": 59, "task": "march"}
+{"source": "MPI_HDM05/mm/HDM_mm_01-02_02_120_poses.npz", "start_frame": 184, "stop_frame": 239, "task": "march"}
+{"source": "MPI_HDM05/mm/HDM_mm_01-02_03_120_poses.npz", "start_frame": 174, "stop_frame": 237, "task": "march"}
+{"source": "TCD_handMocap/ExperimentDatabase/Run02_poses.npz", "start_frame": 0, "stop_frame": 80, "task": "march"}
+{"source": "BMLmovi/Subject_79_F_MoSh/Subject_79_F_11_poses.npz", "start_frame": 13, "stop_frame": 60, "task": "march"}
+{"source": "BMLmovi/Subject_22_F_MoSh/Subject_22_F_9_poses.npz", "start_frame": 0, "stop_frame": 44, "task": "reach"}
+{"source": "BMLmovi/Subject_23_F_MoSh/Subject_23_F_16_poses.npz", "start_frame": 0, "stop_frame": 24, "task": "reach"}
+{"source": "BMLmovi/Subject_31_F_MoSh/Subject_31_F_16_poses.npz", "start_frame": 0, "stop_frame": 35, "task": "reach"}
+{"source": "BMLmovi/Subject_35_F_MoSh/Subject_35_F_21_poses.npz", "start_frame": 86, "stop_frame": 146, "task": "reach"}
+{"source": "BMLmovi/Subject_37_F_MoSh/Subject_37_F_20_poses.npz", "start_frame": 0, "stop_frame": 36, "task": "reach"}
+{"source": "BMLmovi/Subject_43_F_MoSh/Subject_43_F_4_poses.npz", "start_frame": 0, "stop_frame": 54, "task": "reach"}
+{"source": "BMLmovi/Subject_44_F_MoSh/Subject_44_F_4_poses.npz", "start_frame": 32, "stop_frame": 64, "task": "reach"}
+{"source": "BMLmovi/Subject_52_F_MoSh/Subject_52_F_18_poses.npz", "start_frame": 8, "stop_frame": 23, "task": "reach"}
+{"source": "BMLmovi/Subject_69_F_MoSh/Subject_69_F_10_poses.npz", "start_frame": 0, "stop_frame": 33, "task": "reach"}
+{"source": "BMLmovi/Subject_78_F_MoSh/Subject_78_F_8_poses.npz", "start_frame": 0, "stop_frame": 36, "task": "reach"}
+{"source": "BMLmovi/Subject_86_F_MoSh/Subject_86_F_13_poses.npz", "start_frame": 0, "stop_frame": 37, "task": "reach"}
+{"source": "CMU/15/15_04_poses.npz", "start_frame": 1136, "stop_frame": 1151, "task": "reach"}
+{"source": "CMU/29/29_05_poses.npz", "start_frame": 21, "stop_frame": 62, "task": "reach"}
+{"source": "CMU/32/32_06_poses.npz", "start_frame": 863, "stop_frame": 884, "task": "reach"}
+{"source": "CMU/62/62_17_poses.npz", "start_frame": 26, "stop_frame": 51, "task": "reach"}
+{"source": "CMU/62/62_19_poses.npz", "start_frame": 53, "stop_frame": 81, "task": "reach"}
+{"source": "CMU/62/62_24_poses.npz", "start_frame": 65, "stop_frame": 85, "task": "reach"}
+{"source": "DFaust_67/50026/50026_punching_poses.npz", "start_frame": 55, "stop_frame": 71, "task": "reach"}
+{"source": "Eyes_Japan_Dataset/hamada/gesture_etc-22-mobile receive-hamada_poses.npz", "start_frame": 95, "stop_frame": 115, "task": "reach"}
+{"source": "Eyes_Japan_Dataset/hamada/throw_toss-13-pass to right light-hamada_poses.npz", "start_frame": 381, "stop_frame": 398, "task": "reach"}
+{"source": "Eyes_Japan_Dataset/hamada/throw_toss-13-pass to right light-hamada_poses.npz", "start_frame": 248, "stop_frame": 263, "task": "reach"}
+{"source": "KIT/1226/Trial_08_poses.npz", "start_frame": 70, "stop_frame": 130, "task": "reach"}
+{"source": "KIT/1226/Trial_15_poses.npz", "start_frame": 20, "stop_frame": 46, "task": "reach"}
+{"source": "KIT/1717/displace_tilt_side_38_poses.npz", "start_frame": 2, "stop_frame": 23, "task": "reach"}
+{"source": "KIT/291/jumping_jack01_poses.npz", "start_frame": 39, "stop_frame": 63, "task": "reach"}
+{"source": "KIT/291/point_at01_poses.npz", "start_frame": 0, "stop_frame": 33, "task": "reach"}
+{"source": "KIT/291/point_at_right03_poses.npz", "start_frame": 68, "stop_frame": 100, "task": "reach"}
+{"source": "KIT/291/point_at_right03_poses.npz", "start_frame": 31, "stop_frame": 68, "task": "reach"}
+{"source": "KIT/3/912_3_05_poses.npz", "start_frame": 119, "stop_frame": 167, "task": "reach"}
+{"source": "KIT/3/912_3_08_poses.npz", "start_frame": 192, "stop_frame": 237, "task": "reach"}
+{"source": "KIT/441/PizzaDelivery01_poses.npz", "start_frame": 260, "stop_frame": 280, "task": "reach"}
+{"source": "KIT/441/PizzaDelivery01_poses.npz", "start_frame": 321, "stop_frame": 338, "task": "reach"}
+{"source": "KIT/442/PizzaDelivery04_poses.npz", "start_frame": 134, "stop_frame": 178, "task": "reach"}
+{"source": "KIT/442/PizzaDelivery04_poses.npz", "start_frame": 248, "stop_frame": 276, "task": "reach"}
+{"source": "KIT/551/pour04_poses.npz", "start_frame": 45, "stop_frame": 64, "task": "reach"}
+{"source": "MPI_HDM05/dg/HDM_dg_02-03_01_120_poses.npz", "start_frame": 94, "stop_frame": 114, "task": "reach"}
+{"source": "MPI_HDM05/dg/HDM_dg_02-03_02_120_poses.npz", "start_frame": 345, "stop_frame": 392, "task": "reach"}
+{"source": "TCD_handMocap/ExperimentDatabase/direction01_2_poses.npz", "start_frame": 16, "stop_frame": 76, "task": "reach"}
+{"source": "BMLmovi/Subject_54_F_MoSh/Subject_54_F_7_poses.npz", "start_frame": 0, "stop_frame": 41, "task": "reach"}
+{"source": "BMLmovi/Subject_68_F_MoSh/Subject_68_F_15_poses.npz", "start_frame": 0, "stop_frame": 45, "task": "reach"}
+{"source": "BMLmovi/Subject_68_F_MoSh/Subject_68_F_15_poses.npz", "start_frame": 45, "stop_frame": 77, "task": "reach"}
+{"source": "Eyes_Japan_Dataset/shiono/gesture_etc-34-peace-shiono_poses.npz", "start_frame": 83, "stop_frame": 98, "task": "reach"}
+{"source": "KIT/1226/Trial_01_poses.npz", "start_frame": 1210, "stop_frame": 1242, "task": "reach"}
+{"source": "KIT/1226/Trial_23_poses.npz", "start_frame": 20, "stop_frame": 48, "task": "reach"}
+{"source": "KIT/1747/displace_tilt_middle_21_poses.npz", "start_frame": 144, "stop_frame": 159, "task": "reach"}
+{"source": "KIT/1747/displace_tilt_middle_21_poses.npz", "start_frame": 6, "stop_frame": 25, "task": "reach"}
+{"source": "KIT/3/lean_over_table03_poses.npz", "start_frame": 147, "stop_frame": 189, "task": "reach"}
+{"source": "MPI_HDM05/bk/HDM_bk_01-01_01_120_poses.npz", "start_frame": 672, "stop_frame": 698, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/bk/HDM_bk_01-01_01_120_poses.npz", "start_frame": 697, "stop_frame": 722, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/bk/HDM_bk_01-01_01_120_poses.npz", "start_frame": 721, "stop_frame": 747, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/bk/HDM_bk_01-01_01_120_poses.npz", "start_frame": 746, "stop_frame": 770, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/bk/HDM_bk_01-01_01_120_poses.npz", "start_frame": 769, "stop_frame": 794, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/bk/HDM_bk_01-01_02_120_poses.npz", "start_frame": 637, "stop_frame": 663, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/bk/HDM_bk_01-01_02_120_poses.npz", "start_frame": 662, "stop_frame": 687, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/bk/HDM_bk_01-01_02_120_poses.npz", "start_frame": 686, "stop_frame": 711, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/bk/HDM_bk_01-01_02_120_poses.npz", "start_frame": 710, "stop_frame": 739, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/bk/HDM_bk_01-01_03_120_poses.npz", "start_frame": 635, "stop_frame": 657, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/bk/HDM_bk_01-01_03_120_poses.npz", "start_frame": 656, "stop_frame": 679, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/bk/HDM_bk_01-01_03_120_poses.npz", "start_frame": 678, "stop_frame": 701, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/bk/HDM_bk_01-01_03_120_poses.npz", "start_frame": 700, "stop_frame": 731, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_01-01_01_120_poses.npz", "start_frame": 534, "stop_frame": 558, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_01-01_01_120_poses.npz", "start_frame": 557, "stop_frame": 580, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_01-01_01_120_poses.npz", "start_frame": 579, "stop_frame": 607, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_01-01_02_120_poses.npz", "start_frame": 484, "stop_frame": 509, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_01-01_02_120_poses.npz", "start_frame": 508, "stop_frame": 533, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_01-01_02_120_poses.npz", "start_frame": 532, "stop_frame": 561, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_01-01_03_120_poses.npz", "start_frame": 531, "stop_frame": 557, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_01-01_03_120_poses.npz", "start_frame": 556, "stop_frame": 582, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_01-01_03_120_poses.npz", "start_frame": 581, "stop_frame": 612, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_01-01_04_120_poses.npz", "start_frame": 509, "stop_frame": 536, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_01-01_04_120_poses.npz", "start_frame": 535, "stop_frame": 560, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_01-01_04_120_poses.npz", "start_frame": 559, "stop_frame": 588, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/mm/HDM_mm_01-01_01_120_poses.npz", "start_frame": 538, "stop_frame": 562, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/mm/HDM_mm_01-01_01_120_poses.npz", "start_frame": 561, "stop_frame": 586, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/mm/HDM_mm_01-01_01_120_poses.npz", "start_frame": 585, "stop_frame": 614, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/tr/HDM_tr_01-01_01_120_poses.npz", "start_frame": 586, "stop_frame": 613, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/tr/HDM_tr_01-01_01_120_poses.npz", "start_frame": 612, "stop_frame": 641, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/tr/HDM_tr_01-01_01_120_poses.npz", "start_frame": 640, "stop_frame": 671, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/tr/HDM_tr_01-01_02_120_poses.npz", "start_frame": 554, "stop_frame": 579, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/tr/HDM_tr_01-01_02_120_poses.npz", "start_frame": 578, "stop_frame": 604, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/tr/HDM_tr_01-01_02_120_poses.npz", "start_frame": 603, "stop_frame": 631, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/mm/HDM_mm_01-01_03_120_poses.npz", "start_frame": 490, "stop_frame": 514, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/mm/HDM_mm_01-01_03_120_poses.npz", "start_frame": 513, "stop_frame": 535, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/mm/HDM_mm_01-01_03_120_poses.npz", "start_frame": 534, "stop_frame": 561, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/tr/HDM_tr_01-01_03_120_poses.npz", "start_frame": 572, "stop_frame": 596, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/tr/HDM_tr_01-01_03_120_poses.npz", "start_frame": 595, "stop_frame": 621, "task": "sidestep", "mirror": true}
+{"source": "MPI_HDM05/tr/HDM_tr_01-01_03_120_poses.npz", "start_frame": 620, "stop_frame": 650, "task": "sidestep", "mirror": true}
+{"source": "BMLmovi/Subject_55_F_MoSh/Subject_55_F_8_poses.npz", "start_frame": 3, "stop_frame": 45, "task": "squat"}
+{"source": "BMLmovi/Subject_55_F_MoSh/Subject_55_F_8_poses.npz", "start_frame": 47, "stop_frame": 90, "task": "squat"}
+{"source": "BMLmovi/Subject_74_F_MoSh/Subject_74_F_5_poses.npz", "start_frame": 6, "stop_frame": 52, "task": "squat"}
+{"source": "BMLmovi/Subject_74_F_MoSh/Subject_74_F_5_poses.npz", "start_frame": 61, "stop_frame": 101, "task": "squat"}
+{"source": "KIT/200/Kniebeuge02_poses.npz", "start_frame": 27, "stop_frame": 73, "task": "squat"}
+{"source": "KIT/572/squat02_poses.npz", "start_frame": 29, "stop_frame": 73, "task": "squat"}
+{"source": "KIT/572/squat03_poses.npz", "start_frame": 24, "stop_frame": 66, "task": "squat"}
+{"source": "KIT/572/squat04_poses.npz", "start_frame": 31, "stop_frame": 77, "task": "squat"}
+{"source": "KIT/572/squat05_poses.npz", "start_frame": 31, "stop_frame": 76, "task": "squat"}
+{"source": "MPI_HDM05/bk/HDM_bk_03-05_01_120_poses.npz", "start_frame": 829, "stop_frame": 869, "task": "squat"}
+{"source": "MPI_HDM05/tr/HDM_tr_03-05_01_120_poses.npz", "start_frame": 588, "stop_frame": 628, "task": "squat"}
+{"source": "MPI_HDM05/tr/HDM_tr_03-05_01_120_poses.npz", "start_frame": 632, "stop_frame": 672, "task": "squat"}
+{"source": "MPI_HDM05/tr/HDM_tr_03-05_03_120_poses.npz", "start_frame": 496, "stop_frame": 541, "task": "squat"}
+{"source": "MPI_HDM05/tr/HDM_tr_03-05_03_120_poses.npz", "start_frame": 545, "stop_frame": 588, "task": "squat"}
+{"source": "MPI_HDM05/tr/HDM_tr_03-05_03_120_poses.npz", "start_frame": 593, "stop_frame": 635, "task": "squat"}
+{"source": "MPI_HDM05/tr/HDM_tr_03-05_03_120_poses.npz", "start_frame": 639, "stop_frame": 681, "task": "squat"}
+{"source": "MPI_mosh/00043/simple_crouch_poses.npz", "start_frame": 18, "stop_frame": 58, "task": "squat"}
+{"source": "MPI_mosh/00043/simple_crouch_poses.npz", "start_frame": 93, "stop_frame": 133, "task": "squat"}
+{"source": "SSM_synced/20160330_03333/ATU_001_poses.npz", "start_frame": 39, "stop_frame": 79, "task": "squat"}
+{"source": "TotalCapture/s1/rom2_poses.npz", "start_frame": 2117, "stop_frame": 2183, "task": "squat"}
+{"source": "TotalCapture/s3/rom2_poses.npz", "start_frame": 1659, "stop_frame": 1741, "task": "squat"}
+{"source": "TotalCapture/s3/rom3_poses.npz", "start_frame": 1498, "stop_frame": 1568, "task": "squat"}
+{"source": "KIT/200/Kniebeuge06_poses.npz", "start_frame": 15, "stop_frame": 60, "task": "squat"}
+{"source": "MPI_HDM05/bk/HDM_bk_03-05_03_120_poses.npz", "start_frame": 590, "stop_frame": 630, "task": "squat"}
+{"source": "CMU/144/144_21_poses.npz", "start_frame": 22, "stop_frame": 62, "task": "strike"}
+{"source": "CMU/144/144_21_poses.npz", "start_frame": 45, "stop_frame": 85, "task": "strike"}
+{"source": "CMU/144/144_21_poses.npz", "start_frame": 70, "stop_frame": 110, "task": "strike"}
+{"source": "CMU/144/144_21_poses.npz", "start_frame": 93, "stop_frame": 133, "task": "strike"}
+{"source": "CMU/144/144_21_poses.npz", "start_frame": 226, "stop_frame": 266, "task": "strike"}
+{"source": "CMU/15/15_04_poses.npz", "start_frame": 2893, "stop_frame": 2933, "task": "strike"}
+{"source": "CMU/29/29_06_poses.npz", "start_frame": 90, "stop_frame": 130, "task": "strike"}
+{"source": "CMU/86/86_01_poses.npz", "start_frame": 341, "stop_frame": 381, "task": "strike"}
+{"source": "CMU/86/86_02_poses.npz", "start_frame": 1480, "stop_frame": 1520, "task": "strike"}
+{"source": "DFaust_67/50027/50027_punching_poses.npz", "start_frame": 12, "stop_frame": 52, "task": "strike"}
+{"source": "Eyes_Japan_Dataset/yokoyama/karate-08-jab-yokoyama_poses.npz", "start_frame": 134, "stop_frame": 174, "task": "strike"}
+{"source": "HumanEva/S1/Box_3_poses.npz", "start_frame": 178, "stop_frame": 218, "task": "strike"}
+{"source": "MPI_HDM05/bk/HDM_bk_03-02_01_120_poses.npz", "start_frame": 466, "stop_frame": 506, "task": "strike"}
+{"source": "MPI_HDM05/bk/HDM_bk_03-02_01_120_poses.npz", "start_frame": 491, "stop_frame": 531, "task": "strike"}
+{"source": "MPI_HDM05/bk/HDM_bk_03-02_03_120_poses.npz", "start_frame": 419, "stop_frame": 459, "task": "strike"}
+{"source": "MPI_HDM05/dg/HDM_dg_03-02_02_120_poses.npz", "start_frame": 577, "stop_frame": 617, "task": "strike"}
+{"source": "MPI_HDM05/tr/HDM_tr_03-02_01_120_poses.npz", "start_frame": 467, "stop_frame": 507, "task": "strike"}
+{"source": "MPI_HDM05/tr/HDM_tr_03-02_01_120_poses.npz", "start_frame": 492, "stop_frame": 532, "task": "strike"}
+{"source": "CMU/15/15_13_poses.npz", "start_frame": 396, "stop_frame": 436, "task": "strike"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 0, "stop_frame": 70, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 0, "stop_frame": 70, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 15, "stop_frame": 67, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 15, "stop_frame": 67, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 36, "stop_frame": 59, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 36, "stop_frame": 59, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 36, "stop_frame": 58, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 36, "stop_frame": 58, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 39, "stop_frame": 67, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 39, "stop_frame": 67, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 80, "stop_frame": 140, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 80, "stop_frame": 140, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 80, "stop_frame": 120, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 80, "stop_frame": 120, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 85, "stop_frame": 137, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 85, "stop_frame": 137, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 107, "stop_frame": 135, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 107, "stop_frame": 129, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 107, "stop_frame": 129, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 107, "stop_frame": 130, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 107, "stop_frame": 130, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 107, "stop_frame": 135, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 140, "stop_frame": 210, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 140, "stop_frame": 210, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 150, "stop_frame": 200, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 150, "stop_frame": 200, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 151, "stop_frame": 178, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 151, "stop_frame": 178, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 152, "stop_frame": 174, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 152, "stop_frame": 174, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 154, "stop_frame": 177, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 154, "stop_frame": 177, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 155, "stop_frame": 197, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 155, "stop_frame": 197, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 240, "stop_frame": 310, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 240, "stop_frame": 310, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 241, "stop_frame": 267, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 241, "stop_frame": 267, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 245, "stop_frame": 306, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 245, "stop_frame": 306, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 245, "stop_frame": 294, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub001/0017_circle_walk_poses.npz", "start_frame": 245, "stop_frame": 294, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub004/0019_circle_walk_poses.npz", "start_frame": 70, "stop_frame": 126, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub004/0019_circle_walk_poses.npz", "start_frame": 70, "stop_frame": 126, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub004/0019_circle_walk_poses.npz", "start_frame": 70, "stop_frame": 160, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub004/0019_circle_walk_poses.npz", "start_frame": 70, "stop_frame": 160, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub004/0019_circle_walk_poses.npz", "start_frame": 75, "stop_frame": 142, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub004/0019_circle_walk_poses.npz", "start_frame": 75, "stop_frame": 142, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub004/0019_circle_walk_poses.npz", "start_frame": 80, "stop_frame": 160, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub004/0019_circle_walk_poses.npz", "start_frame": 80, "stop_frame": 160, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub004/0019_circle_walk_poses.npz", "start_frame": 97, "stop_frame": 126, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub004/0019_circle_walk_poses.npz", "start_frame": 97, "stop_frame": 126, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub004/0019_circle_walk_poses.npz", "start_frame": 210, "stop_frame": 255, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub004/0019_circle_walk_poses.npz", "start_frame": 210, "stop_frame": 290, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub004/0019_circle_walk_poses.npz", "start_frame": 210, "stop_frame": 290, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub004/0019_circle_walk_poses.npz", "start_frame": 210, "stop_frame": 255, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub004/0019_circle_walk_poses.npz", "start_frame": 215, "stop_frame": 283, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub004/0019_circle_walk_poses.npz", "start_frame": 215, "stop_frame": 283, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub012/0028_circle_walk_poses.npz", "start_frame": 70, "stop_frame": 150, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub012/0028_circle_walk_poses.npz", "start_frame": 70, "stop_frame": 150, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub012/0028_circle_walk_poses.npz", "start_frame": 200, "stop_frame": 280, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub012/0028_circle_walk_poses.npz", "start_frame": 200, "stop_frame": 280, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub014/0027_circle_walk_poses.npz", "start_frame": 226, "stop_frame": 316, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub014/0027_circle_walk_poses.npz", "start_frame": 226, "stop_frame": 316, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub014/0027_circle_walk_poses.npz", "start_frame": 226, "stop_frame": 295, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub014/0027_circle_walk_poses.npz", "start_frame": 226, "stop_frame": 295, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub014/0027_circle_walk_poses.npz", "start_frame": 231, "stop_frame": 316, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub014/0027_circle_walk_poses.npz", "start_frame": 231, "stop_frame": 316, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub014/0027_circle_walk_poses.npz", "start_frame": 246, "stop_frame": 286, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub014/0027_circle_walk_poses.npz", "start_frame": 246, "stop_frame": 290, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub014/0027_circle_walk_poses.npz", "start_frame": 246, "stop_frame": 305, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub014/0027_circle_walk_poses.npz", "start_frame": 246, "stop_frame": 286, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub014/0027_circle_walk_poses.npz", "start_frame": 246, "stop_frame": 305, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub014/0027_circle_walk_poses.npz", "start_frame": 246, "stop_frame": 290, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub032/0027_circle_walk_poses.npz", "start_frame": 34, "stop_frame": 104, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub032/0027_circle_walk_poses.npz", "start_frame": 34, "stop_frame": 104, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub032/0027_circle_walk_poses.npz", "start_frame": 44, "stop_frame": 96, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub032/0027_circle_walk_poses.npz", "start_frame": 44, "stop_frame": 96, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub036/0028_circle_walk_poses.npz", "start_frame": 50, "stop_frame": 110, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub036/0028_circle_walk_poses.npz", "start_frame": 50, "stop_frame": 90, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub036/0028_circle_walk_poses.npz", "start_frame": 50, "stop_frame": 90, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub036/0028_circle_walk_poses.npz", "start_frame": 50, "stop_frame": 103, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub036/0028_circle_walk_poses.npz", "start_frame": 50, "stop_frame": 103, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub036/0028_circle_walk_poses.npz", "start_frame": 50, "stop_frame": 110, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub036/0028_circle_walk_poses.npz", "start_frame": 65, "stop_frame": 108, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub036/0028_circle_walk_poses.npz", "start_frame": 65, "stop_frame": 108, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub038/0027_circle_walk_poses.npz", "start_frame": 150, "stop_frame": 210, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub038/0027_circle_walk_poses.npz", "start_frame": 150, "stop_frame": 210, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub038/0027_circle_walk_poses.npz", "start_frame": 155, "stop_frame": 195, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub038/0027_circle_walk_poses.npz", "start_frame": 155, "stop_frame": 195, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub038/0027_circle_walk_poses.npz", "start_frame": 170, "stop_frame": 210, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub038/0027_circle_walk_poses.npz", "start_frame": 170, "stop_frame": 210, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub038/0027_circle_walk_poses.npz", "start_frame": 181, "stop_frame": 206, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub038/0027_circle_walk_poses.npz", "start_frame": 181, "stop_frame": 206, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub039/0027_circle_walk_poses.npz", "start_frame": 290, "stop_frame": 370, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub039/0027_circle_walk_poses.npz", "start_frame": 290, "stop_frame": 370, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub039/0027_circle_walk_poses.npz", "start_frame": 300, "stop_frame": 359, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub039/0027_circle_walk_poses.npz", "start_frame": 300, "stop_frame": 359, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub039/0027_circle_walk_poses.npz", "start_frame": 310, "stop_frame": 358, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub039/0027_circle_walk_poses.npz", "start_frame": 310, "stop_frame": 358, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub039/0027_circle_walk_poses.npz", "start_frame": 315, "stop_frame": 358, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub039/0027_circle_walk_poses.npz", "start_frame": 315, "stop_frame": 358, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub043/0026_circle_walk_poses.npz", "start_frame": 150, "stop_frame": 210, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub043/0026_circle_walk_poses.npz", "start_frame": 150, "stop_frame": 210, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub043/0026_circle_walk_poses.npz", "start_frame": 155, "stop_frame": 196, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub043/0026_circle_walk_poses.npz", "start_frame": 155, "stop_frame": 196, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub043/0026_circle_walk_poses.npz", "start_frame": 155, "stop_frame": 206, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub043/0026_circle_walk_poses.npz", "start_frame": 155, "stop_frame": 206, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub043/0026_circle_walk_poses.npz", "start_frame": 188, "stop_frame": 208, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub043/0026_circle_walk_poses.npz", "start_frame": 188, "stop_frame": 208, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 49, "stop_frame": 93, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 49, "stop_frame": 93, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 49, "stop_frame": 109, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 49, "stop_frame": 109, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 59, "stop_frame": 105, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 59, "stop_frame": 105, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 66, "stop_frame": 92, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 66, "stop_frame": 92, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 70, "stop_frame": 92, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 70, "stop_frame": 92, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 119, "stop_frame": 179, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 119, "stop_frame": 170, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 119, "stop_frame": 170, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 119, "stop_frame": 179, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 124, "stop_frame": 168, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 124, "stop_frame": 164, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 124, "stop_frame": 164, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 124, "stop_frame": 168, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 189, "stop_frame": 259, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 189, "stop_frame": 259, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 189, "stop_frame": 210, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 189, "stop_frame": 210, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 190, "stop_frame": 214, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 190, "stop_frame": 214, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 199, "stop_frame": 240, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 204, "stop_frame": 259, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub044/0027_circle_walk_poses.npz", "start_frame": 204, "stop_frame": 259, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 20, "stop_frame": 80, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 20, "stop_frame": 80, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 150, "stop_frame": 230, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 150, "stop_frame": 201, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 150, "stop_frame": 201, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 155, "stop_frame": 228, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 155, "stop_frame": 228, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 160, "stop_frame": 226, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 160, "stop_frame": 226, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 177, "stop_frame": 202, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 177, "stop_frame": 202, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 179, "stop_frame": 201, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 179, "stop_frame": 201, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 180, "stop_frame": 201, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 180, "stop_frame": 201, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 185, "stop_frame": 227, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 185, "stop_frame": 227, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 240, "stop_frame": 294, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 240, "stop_frame": 310, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 240, "stop_frame": 302, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 240, "stop_frame": 302, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 240, "stop_frame": 310, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 240, "stop_frame": 294, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 255, "stop_frame": 297, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub045/0028_circle_walk_poses.npz", "start_frame": 255, "stop_frame": 297, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub058/0027_circle_walk_poses.npz", "start_frame": 55, "stop_frame": 115, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub058/0027_circle_walk_poses.npz", "start_frame": 55, "stop_frame": 115, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub058/0027_circle_walk_poses.npz", "start_frame": 63, "stop_frame": 90, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub058/0027_circle_walk_poses.npz", "start_frame": 63, "stop_frame": 90, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub058/0027_circle_walk_poses.npz", "start_frame": 65, "stop_frame": 115, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub058/0027_circle_walk_poses.npz", "start_frame": 65, "stop_frame": 115, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub068/0027_circle_walk_poses.npz", "start_frame": 230, "stop_frame": 300, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub068/0027_circle_walk_poses.npz", "start_frame": 260, "stop_frame": 294, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub072/0027_circle_walk_poses.npz", "start_frame": 110, "stop_frame": 170, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub072/0027_circle_walk_poses.npz", "start_frame": 110, "stop_frame": 170, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub072/0027_circle_walk_poses.npz", "start_frame": 180, "stop_frame": 240, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub072/0027_circle_walk_poses.npz", "start_frame": 180, "stop_frame": 240, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub072/0027_circle_walk_poses.npz", "start_frame": 185, "stop_frame": 238, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub072/0027_circle_walk_poses.npz", "start_frame": 185, "stop_frame": 238, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub072/0027_circle_walk_poses.npz", "start_frame": 260, "stop_frame": 324, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub072/0027_circle_walk_poses.npz", "start_frame": 260, "stop_frame": 324, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub072/0027_circle_walk_poses.npz", "start_frame": 260, "stop_frame": 330, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub072/0027_circle_walk_poses.npz", "start_frame": 260, "stop_frame": 330, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub072/0027_circle_walk_poses.npz", "start_frame": 275, "stop_frame": 322, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub072/0027_circle_walk_poses.npz", "start_frame": 275, "stop_frame": 322, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub072/0027_circle_walk_poses.npz", "start_frame": 275, "stop_frame": 317, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub072/0027_circle_walk_poses.npz", "start_frame": 275, "stop_frame": 317, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub072/0027_circle_walk_poses.npz", "start_frame": 302, "stop_frame": 328, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub072/0027_circle_walk_poses.npz", "start_frame": 302, "stop_frame": 328, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub076/0027_circle_walk_poses.npz", "start_frame": 110, "stop_frame": 170, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub076/0027_circle_walk_poses.npz", "start_frame": 110, "stop_frame": 170, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub076/0027_circle_walk_poses.npz", "start_frame": 125, "stop_frame": 153, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub076/0027_circle_walk_poses.npz", "start_frame": 125, "stop_frame": 153, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub079/0026_circle_walk_poses.npz", "start_frame": 32, "stop_frame": 92, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub079/0026_circle_walk_poses.npz", "start_frame": 32, "stop_frame": 92, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub079/0026_circle_walk_poses.npz", "start_frame": 192, "stop_frame": 262, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub079/0026_circle_walk_poses.npz", "start_frame": 192, "stop_frame": 262, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub079/0026_circle_walk_poses.npz", "start_frame": 197, "stop_frame": 257, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub079/0026_circle_walk_poses.npz", "start_frame": 197, "stop_frame": 257, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 35, "stop_frame": 81, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 35, "stop_frame": 95, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 35, "stop_frame": 95, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 35, "stop_frame": 81, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 45, "stop_frame": 73, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 45, "stop_frame": 73, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 95, "stop_frame": 165, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 95, "stop_frame": 165, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 95, "stop_frame": 161, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 95, "stop_frame": 161, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 100, "stop_frame": 140, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 100, "stop_frame": 143, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 100, "stop_frame": 140, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 100, "stop_frame": 143, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 102, "stop_frame": 131, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 102, "stop_frame": 131, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 110, "stop_frame": 160, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 110, "stop_frame": 160, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 119, "stop_frame": 139, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 119, "stop_frame": 139, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 120, "stop_frame": 142, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub083/0027_circle_walk_poses.npz", "start_frame": 120, "stop_frame": 142, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 30, "stop_frame": 110, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 30, "stop_frame": 110, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 31, "stop_frame": 57, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 31, "stop_frame": 57, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 35, "stop_frame": 110, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 35, "stop_frame": 110, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 40, "stop_frame": 106, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 40, "stop_frame": 80, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 40, "stop_frame": 80, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 40, "stop_frame": 106, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 55, "stop_frame": 106, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 55, "stop_frame": 106, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 120, "stop_frame": 190, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 120, "stop_frame": 186, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 120, "stop_frame": 190, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 120, "stop_frame": 186, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 156, "stop_frame": 185, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 156, "stop_frame": 185, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 157, "stop_frame": 182, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 157, "stop_frame": 182, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 190, "stop_frame": 270, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 190, "stop_frame": 270, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 200, "stop_frame": 265, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 200, "stop_frame": 265, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 205, "stop_frame": 259, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 205, "stop_frame": 259, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 210, "stop_frame": 250, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 210, "stop_frame": 250, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 215, "stop_frame": 255, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 215, "stop_frame": 255, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 233, "stop_frame": 263, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 233, "stop_frame": 263, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 233, "stop_frame": 259, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 233, "stop_frame": 259, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 234, "stop_frame": 257, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub099/0027_circle_walk_poses.npz", "start_frame": 234, "stop_frame": 257, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 49, "stop_frame": 119, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 49, "stop_frame": 102, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 49, "stop_frame": 102, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 49, "stop_frame": 119, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 59, "stop_frame": 104, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 83, "stop_frame": 106, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 83, "stop_frame": 106, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 92, "stop_frame": 119, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 92, "stop_frame": 119, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 129, "stop_frame": 199, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 129, "stop_frame": 199, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 149, "stop_frame": 199, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 149, "stop_frame": 199, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 154, "stop_frame": 195, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 154, "stop_frame": 195, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 163, "stop_frame": 192, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 163, "stop_frame": 192, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 209, "stop_frame": 259, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 209, "stop_frame": 269, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 209, "stop_frame": 259, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 209, "stop_frame": 269, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 209, "stop_frame": 251, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 209, "stop_frame": 251, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 228, "stop_frame": 250, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 228, "stop_frame": 250, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 228, "stop_frame": 251, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 228, "stop_frame": 251, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 230, "stop_frame": 250, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 230, "stop_frame": 250, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 235, "stop_frame": 266, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub101/0026_circle_walk_poses.npz", "start_frame": 235, "stop_frame": 266, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub103/0027_circle_walk_poses.npz", "start_frame": 100, "stop_frame": 170, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub103/0027_circle_walk_poses.npz", "start_frame": 100, "stop_frame": 170, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub103/0027_circle_walk_poses.npz", "start_frame": 100, "stop_frame": 162, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub103/0027_circle_walk_poses.npz", "start_frame": 100, "stop_frame": 162, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub103/0027_circle_walk_poses.npz", "start_frame": 260, "stop_frame": 330, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub103/0027_circle_walk_poses.npz", "start_frame": 260, "stop_frame": 330, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub103/0027_circle_walk_poses.npz", "start_frame": 265, "stop_frame": 323, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub103/0027_circle_walk_poses.npz", "start_frame": 265, "stop_frame": 323, "task": "turn"}
+{"source": "EKUT/125/WCC1_poses.npz", "start_frame": 140, "stop_frame": 200, "task": "turn", "mirror": true}
+{"source": "EKUT/125/WCC1_poses.npz", "start_frame": 140, "stop_frame": 197, "task": "turn"}
+{"source": "EKUT/125/WCC1_poses.npz", "start_frame": 140, "stop_frame": 200, "task": "turn"}
+{"source": "EKUT/125/WCC1_poses.npz", "start_frame": 140, "stop_frame": 197, "task": "turn", "mirror": true}
+{"source": "EKUT/125/WCC1_poses.npz", "start_frame": 145, "stop_frame": 190, "task": "turn"}
+{"source": "EKUT/125/WCC1_poses.npz", "start_frame": 145, "stop_frame": 190, "task": "turn", "mirror": true}
+{"source": "EKUT/125/WCC1_poses.npz", "start_frame": 150, "stop_frame": 190, "task": "turn", "mirror": true}
+{"source": "EKUT/125/WCC1_poses.npz", "start_frame": 150, "stop_frame": 190, "task": "turn"}
+{"source": "EKUT/125/WCC2_poses.npz", "start_frame": 120, "stop_frame": 180, "task": "turn"}
+{"source": "EKUT/125/WCC2_poses.npz", "start_frame": 120, "stop_frame": 180, "task": "turn", "mirror": true}
+{"source": "EKUT/125/WCC2_poses.npz", "start_frame": 180, "stop_frame": 238, "task": "turn"}
+{"source": "EKUT/125/WCC2_poses.npz", "start_frame": 180, "stop_frame": 240, "task": "turn"}
+{"source": "EKUT/125/WCC2_poses.npz", "start_frame": 180, "stop_frame": 238, "task": "turn", "mirror": true}
+{"source": "EKUT/125/WCC2_poses.npz", "start_frame": 180, "stop_frame": 240, "task": "turn", "mirror": true}
+{"source": "HumanEva/S3/Walking_3_poses.npz", "start_frame": 58, "stop_frame": 118, "task": "turn"}
+{"source": "HumanEva/S3/Walking_3_poses.npz", "start_frame": 73, "stop_frame": 117, "task": "turn"}
+{"source": "HumanEva/S3/Walking_3_poses.npz", "start_frame": 92, "stop_frame": 116, "task": "turn", "mirror": true}
+{"source": "HumanEva/S3/Walking_3_poses.npz", "start_frame": 92, "stop_frame": 116, "task": "turn"}
+{"source": "HumanEva/S3/Walking_3_poses.npz", "start_frame": 128, "stop_frame": 188, "task": "turn", "mirror": true}
+{"source": "HumanEva/S3/Walking_3_poses.npz", "start_frame": 128, "stop_frame": 188, "task": "turn"}
+{"source": "KIT/10/WalkInClockwiseCircle04_poses.npz", "start_frame": 50, "stop_frame": 98, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInClockwiseCircle04_poses.npz", "start_frame": 50, "stop_frame": 98, "task": "turn"}
+{"source": "KIT/10/WalkInClockwiseCircle04_poses.npz", "start_frame": 50, "stop_frame": 110, "task": "turn"}
+{"source": "KIT/10/WalkInClockwiseCircle04_poses.npz", "start_frame": 55, "stop_frame": 110, "task": "turn"}
+{"source": "KIT/10/WalkInClockwiseCircle07_poses.npz", "start_frame": 30, "stop_frame": 79, "task": "turn"}
+{"source": "KIT/10/WalkInClockwiseCircle07_poses.npz", "start_frame": 30, "stop_frame": 90, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInClockwiseCircle07_poses.npz", "start_frame": 30, "stop_frame": 79, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInClockwiseCircle07_poses.npz", "start_frame": 30, "stop_frame": 90, "task": "turn"}
+{"source": "KIT/10/WalkInClockwiseCircle07_poses.npz", "start_frame": 35, "stop_frame": 89, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInClockwiseCircle07_poses.npz", "start_frame": 35, "stop_frame": 89, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle01_poses.npz", "start_frame": 30, "stop_frame": 77, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle01_poses.npz", "start_frame": 30, "stop_frame": 90, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle01_poses.npz", "start_frame": 30, "stop_frame": 90, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle01_poses.npz", "start_frame": 30, "stop_frame": 77, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle01_poses.npz", "start_frame": 35, "stop_frame": 86, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle01_poses.npz", "start_frame": 35, "stop_frame": 86, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle02_poses.npz", "start_frame": 30, "stop_frame": 85, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle02_poses.npz", "start_frame": 30, "stop_frame": 85, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle02_poses.npz", "start_frame": 30, "stop_frame": 90, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle02_poses.npz", "start_frame": 30, "stop_frame": 90, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle02_poses.npz", "start_frame": 35, "stop_frame": 81, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle02_poses.npz", "start_frame": 35, "stop_frame": 81, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle02_poses.npz", "start_frame": 35, "stop_frame": 76, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle03_poses.npz", "start_frame": 20, "stop_frame": 63, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle03_poses.npz", "start_frame": 20, "stop_frame": 73, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle03_poses.npz", "start_frame": 20, "stop_frame": 80, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle03_poses.npz", "start_frame": 20, "stop_frame": 63, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle03_poses.npz", "start_frame": 20, "stop_frame": 73, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle03_poses.npz", "start_frame": 20, "stop_frame": 80, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle04_poses.npz", "start_frame": 0, "stop_frame": 60, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle04_poses.npz", "start_frame": 0, "stop_frame": 60, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle04_poses.npz", "start_frame": 5, "stop_frame": 60, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle04_poses.npz", "start_frame": 5, "stop_frame": 60, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle04_poses.npz", "start_frame": 15, "stop_frame": 58, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle04_poses.npz", "start_frame": 15, "stop_frame": 58, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle06_poses.npz", "start_frame": 20, "stop_frame": 62, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle06_poses.npz", "start_frame": 20, "stop_frame": 80, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle06_poses.npz", "start_frame": 20, "stop_frame": 66, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle06_poses.npz", "start_frame": 20, "stop_frame": 62, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle06_poses.npz", "start_frame": 20, "stop_frame": 66, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle06_poses.npz", "start_frame": 20, "stop_frame": 80, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle09_poses.npz", "start_frame": 20, "stop_frame": 77, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle09_poses.npz", "start_frame": 20, "stop_frame": 77, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle09_poses.npz", "start_frame": 20, "stop_frame": 80, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle09_poses.npz", "start_frame": 20, "stop_frame": 80, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle09_poses.npz", "start_frame": 30, "stop_frame": 75, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle09_poses.npz", "start_frame": 30, "stop_frame": 75, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle10_poses.npz", "start_frame": 30, "stop_frame": 75, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle10_poses.npz", "start_frame": 30, "stop_frame": 75, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle10_poses.npz", "start_frame": 30, "stop_frame": 90, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle10_poses.npz", "start_frame": 30, "stop_frame": 90, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle10_poses.npz", "start_frame": 40, "stop_frame": 90, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle10_poses.npz", "start_frame": 40, "stop_frame": 90, "task": "turn", "mirror": true}
+{"source": "KIT/11/WalkInCounterClockwiseCircle01_poses.npz", "start_frame": 50, "stop_frame": 110, "task": "turn"}
+{"source": "KIT/11/WalkInCounterClockwiseCircle01_poses.npz", "start_frame": 50, "stop_frame": 110, "task": "turn", "mirror": true}
+{"source": "KIT/11/WalkInCounterClockwiseCircle01_poses.npz", "start_frame": 50, "stop_frame": 100, "task": "turn", "mirror": true}
+{"source": "KIT/11/WalkInCounterClockwiseCircle01_poses.npz", "start_frame": 50, "stop_frame": 100, "task": "turn"}
+{"source": "KIT/11/WalkInCounterClockwiseCircle01_poses.npz", "start_frame": 70, "stop_frame": 110, "task": "turn"}
+{"source": "KIT/11/WalkInCounterClockwiseCircle01_poses.npz", "start_frame": 70, "stop_frame": 110, "task": "turn", "mirror": true}
+{"source": "KIT/11/WalkInCounterClockwiseCircle08_poses.npz", "start_frame": 50, "stop_frame": 110, "task": "turn"}
+{"source": "KIT/11/WalkInCounterClockwiseCircle08_poses.npz", "start_frame": 50, "stop_frame": 107, "task": "turn", "mirror": true}
+{"source": "KIT/11/WalkInCounterClockwiseCircle08_poses.npz", "start_frame": 50, "stop_frame": 110, "task": "turn", "mirror": true}
+{"source": "KIT/11/WalkInCounterClockwiseCircle08_poses.npz", "start_frame": 50, "stop_frame": 107, "task": "turn"}
+{"source": "KIT/11/WalkInCounterClockwiseCircle08_poses.npz", "start_frame": 55, "stop_frame": 104, "task": "turn", "mirror": true}
+{"source": "KIT/11/WalkInCounterClockwiseCircle08_poses.npz", "start_frame": 55, "stop_frame": 104, "task": "turn"}
+{"source": "KIT/12/WalkInClockwiseCircle09_poses.npz", "start_frame": 20, "stop_frame": 90, "task": "turn"}
+{"source": "KIT/12/WalkInClockwiseCircle09_poses.npz", "start_frame": 20, "stop_frame": 90, "task": "turn", "mirror": true}
+{"source": "KIT/12/WalkInClockwiseCircle09_poses.npz", "start_frame": 30, "stop_frame": 77, "task": "turn", "mirror": true}
+{"source": "KIT/12/WalkInClockwiseCircle09_poses.npz", "start_frame": 30, "stop_frame": 87, "task": "turn"}
+{"source": "KIT/12/WalkInClockwiseCircle09_poses.npz", "start_frame": 30, "stop_frame": 77, "task": "turn"}
+{"source": "KIT/12/WalkInClockwiseCircle09_poses.npz", "start_frame": 30, "stop_frame": 87, "task": "turn", "mirror": true}
+{"source": "KIT/12/WalkInClockwiseCircle09_poses.npz", "start_frame": 35, "stop_frame": 76, "task": "turn", "mirror": true}
+{"source": "KIT/12/WalkInClockwiseCircle09_poses.npz", "start_frame": 35, "stop_frame": 76, "task": "turn"}
+{"source": "KIT/12/WalkInCounterClockwiseCircle01_poses.npz", "start_frame": 26, "stop_frame": 86, "task": "turn"}
+{"source": "KIT/12/WalkInCounterClockwiseCircle01_poses.npz", "start_frame": 26, "stop_frame": 79, "task": "turn"}
+{"source": "KIT/12/WalkInCounterClockwiseCircle01_poses.npz", "start_frame": 26, "stop_frame": 86, "task": "turn", "mirror": true}
+{"source": "KIT/12/WalkInCounterClockwiseCircle01_poses.npz", "start_frame": 26, "stop_frame": 96, "task": "turn"}
+{"source": "KIT/12/WalkInCounterClockwiseCircle01_poses.npz", "start_frame": 26, "stop_frame": 96, "task": "turn", "mirror": true}
+{"source": "KIT/12/WalkInCounterClockwiseCircle01_poses.npz", "start_frame": 26, "stop_frame": 79, "task": "turn", "mirror": true}
+{"source": "KIT/12/WalkInCounterClockwiseCircle01_poses.npz", "start_frame": 34, "stop_frame": 56, "task": "turn"}
+{"source": "KIT/12/WalkInCounterClockwiseCircle01_poses.npz", "start_frame": 41, "stop_frame": 82, "task": "turn"}
+{"source": "KIT/12/WalkInCounterClockwiseCircle01_poses.npz", "start_frame": 41, "stop_frame": 82, "task": "turn", "mirror": true}
+{"source": "KIT/12/WalkInCounterClockwiseCircle05_poses.npz", "start_frame": 30, "stop_frame": 86, "task": "turn"}
+{"source": "KIT/12/WalkInCounterClockwiseCircle05_poses.npz", "start_frame": 30, "stop_frame": 86, "task": "turn", "mirror": true}
+{"source": "KIT/12/WalkInCounterClockwiseCircle05_poses.npz", "start_frame": 30, "stop_frame": 90, "task": "turn"}
+{"source": "KIT/12/WalkInCounterClockwiseCircle05_poses.npz", "start_frame": 30, "stop_frame": 90, "task": "turn", "mirror": true}
+{"source": "KIT/12/WalkInCounterClockwiseCircle05_poses.npz", "start_frame": 30, "stop_frame": 77, "task": "turn", "mirror": true}
+{"source": "KIT/12/WalkInCounterClockwiseCircle05_poses.npz", "start_frame": 30, "stop_frame": 77, "task": "turn"}
+{"source": "KIT/12/WalkInCounterClockwiseCircle05_poses.npz", "start_frame": 31, "stop_frame": 52, "task": "turn"}
+{"source": "KIT/12/WalkInCounterClockwiseCircle05_poses.npz", "start_frame": 35, "stop_frame": 77, "task": "turn"}
+{"source": "KIT/12/WalkInCounterClockwiseCircle05_poses.npz", "start_frame": 35, "stop_frame": 77, "task": "turn", "mirror": true}
+{"source": "KIT/12/WalkInCounterClockwiseCircle07_poses.npz", "start_frame": 30, "stop_frame": 76, "task": "turn"}
+{"source": "KIT/12/WalkInCounterClockwiseCircle07_poses.npz", "start_frame": 30, "stop_frame": 76, "task": "turn", "mirror": true}
+{"source": "KIT/12/WalkInCounterClockwiseCircle07_poses.npz", "start_frame": 30, "stop_frame": 90, "task": "turn", "mirror": true}
+{"source": "KIT/12/WalkInCounterClockwiseCircle07_poses.npz", "start_frame": 30, "stop_frame": 90, "task": "turn"}
+{"source": "KIT/12/WalkInCounterClockwiseCircle07_poses.npz", "start_frame": 31, "stop_frame": 52, "task": "turn"}
+{"source": "KIT/12/WalkInCounterClockwiseCircle07_poses.npz", "start_frame": 31, "stop_frame": 52, "task": "turn", "mirror": true}
+{"source": "KIT/4/WalkInClockwiseCircle06_poses.npz", "start_frame": 53, "stop_frame": 113, "task": "turn"}
+{"source": "KIT/4/WalkInClockwiseCircle06_poses.npz", "start_frame": 53, "stop_frame": 113, "task": "turn", "mirror": true}
+{"source": "KIT/4/WalkInClockwiseCircle06_poses.npz", "start_frame": 53, "stop_frame": 94, "task": "turn"}
+{"source": "KIT/4/WalkInClockwiseCircle06_poses.npz", "start_frame": 53, "stop_frame": 94, "task": "turn", "mirror": true}
+{"source": "KIT/4/WalkInClockwiseCircle06_poses.npz", "start_frame": 58, "stop_frame": 109, "task": "turn"}
+{"source": "KIT/4/WalkInClockwiseCircle06_poses.npz", "start_frame": 58, "stop_frame": 109, "task": "turn", "mirror": true}
+{"source": "KIT/4/WalkInClockwiseCircle06_poses.npz", "start_frame": 63, "stop_frame": 103, "task": "turn", "mirror": true}
+{"source": "KIT/4/WalkInClockwiseCircle06_poses.npz", "start_frame": 63, "stop_frame": 103, "task": "turn"}
+{"source": "KIT/4/WalkInClockwiseCircle07_poses.npz", "start_frame": 50, "stop_frame": 100, "task": "turn"}
+{"source": "KIT/4/WalkInClockwiseCircle07_poses.npz", "start_frame": 50, "stop_frame": 100, "task": "turn", "mirror": true}
+{"source": "KIT/4/WalkInClockwiseCircle07_poses.npz", "start_frame": 50, "stop_frame": 110, "task": "turn", "mirror": true}
+{"source": "KIT/4/WalkInClockwiseCircle07_poses.npz", "start_frame": 50, "stop_frame": 110, "task": "turn"}
+{"source": "KIT/4/WalkInClockwiseCircle10_poses.npz", "start_frame": 50, "stop_frame": 107, "task": "turn"}
+{"source": "KIT/4/WalkInClockwiseCircle10_poses.npz", "start_frame": 50, "stop_frame": 92, "task": "turn", "mirror": true}
+{"source": "KIT/4/WalkInClockwiseCircle10_poses.npz", "start_frame": 50, "stop_frame": 110, "task": "turn", "mirror": true}
+{"source": "KIT/4/WalkInClockwiseCircle10_poses.npz", "start_frame": 50, "stop_frame": 110, "task": "turn"}
+{"source": "KIT/4/WalkInClockwiseCircle10_poses.npz", "start_frame": 50, "stop_frame": 107, "task": "turn", "mirror": true}
+{"source": "KIT/4/WalkInClockwiseCircle10_poses.npz", "start_frame": 50, "stop_frame": 92, "task": "turn"}
+{"source": "KIT/4/WalkInClockwiseCircle10_poses.npz", "start_frame": 65, "stop_frame": 108, "task": "turn", "mirror": true}
+{"source": "KIT/4/WalkInClockwiseCircle10_poses.npz", "start_frame": 65, "stop_frame": 108, "task": "turn"}
+{"source": "KIT/6/WalkInClockwiseCircle09_poses.npz", "start_frame": 40, "stop_frame": 84, "task": "turn", "mirror": true}
+{"source": "KIT/6/WalkInClockwiseCircle09_poses.npz", "start_frame": 40, "stop_frame": 100, "task": "turn"}
+{"source": "KIT/6/WalkInClockwiseCircle09_poses.npz", "start_frame": 40, "stop_frame": 84, "task": "turn"}
+{"source": "KIT/6/WalkInClockwiseCircle09_poses.npz", "start_frame": 40, "stop_frame": 100, "task": "turn", "mirror": true}
+{"source": "KIT/6/WalkInClockwiseCircle09_poses.npz", "start_frame": 45, "stop_frame": 100, "task": "turn"}
+{"source": "KIT/6/WalkInClockwiseCircle09_poses.npz", "start_frame": 45, "stop_frame": 100, "task": "turn", "mirror": true}
+{"source": "KIT/6/WalkInClockwiseCircle09_poses.npz", "start_frame": 60, "stop_frame": 100, "task": "turn", "mirror": true}
+{"source": "KIT/6/WalkInClockwiseCircle09_poses.npz", "start_frame": 60, "stop_frame": 100, "task": "turn"}
+{"source": "KIT/6/WalkInCounterClockwiseCircle01_1_poses.npz", "start_frame": 60, "stop_frame": 120, "task": "turn"}
+{"source": "KIT/6/WalkInCounterClockwiseCircle01_1_poses.npz", "start_frame": 60, "stop_frame": 120, "task": "turn", "mirror": true}
+{"source": "KIT/6/WalkInCounterClockwiseCircle01_1_poses.npz", "start_frame": 65, "stop_frame": 113, "task": "turn", "mirror": true}
+{"source": "KIT/6/WalkInCounterClockwiseCircle01_1_poses.npz", "start_frame": 65, "stop_frame": 113, "task": "turn"}
+{"source": "KIT/6/WalkInCounterClockwiseCircle01_1_poses.npz", "start_frame": 75, "stop_frame": 117, "task": "turn"}
+{"source": "KIT/6/WalkInCounterClockwiseCircle01_1_poses.npz", "start_frame": 75, "stop_frame": 117, "task": "turn", "mirror": true}
+{"source": "KIT/6/WalkInCounterClockwiseCircle02_1_poses.npz", "start_frame": 45, "stop_frame": 105, "task": "turn"}
+{"source": "KIT/6/WalkInCounterClockwiseCircle02_1_poses.npz", "start_frame": 45, "stop_frame": 99, "task": "turn"}
+{"source": "KIT/6/WalkInCounterClockwiseCircle02_1_poses.npz", "start_frame": 45, "stop_frame": 105, "task": "turn", "mirror": true}
+{"source": "KIT/6/WalkInCounterClockwiseCircle02_1_poses.npz", "start_frame": 45, "stop_frame": 99, "task": "turn", "mirror": true}
+{"source": "KIT/6/WalkInCounterClockwiseCircle03_1_poses.npz", "start_frame": 60, "stop_frame": 100, "task": "turn"}
+{"source": "KIT/6/WalkInCounterClockwiseCircle03_1_poses.npz", "start_frame": 60, "stop_frame": 115, "task": "turn", "mirror": true}
+{"source": "KIT/6/WalkInCounterClockwiseCircle03_1_poses.npz", "start_frame": 60, "stop_frame": 100, "task": "turn", "mirror": true}
+{"source": "KIT/6/WalkInCounterClockwiseCircle03_1_poses.npz", "start_frame": 60, "stop_frame": 120, "task": "turn", "mirror": true}
+{"source": "KIT/6/WalkInCounterClockwiseCircle03_1_poses.npz", "start_frame": 60, "stop_frame": 110, "task": "turn", "mirror": true}
+{"source": "KIT/6/WalkInCounterClockwiseCircle03_1_poses.npz", "start_frame": 60, "stop_frame": 110, "task": "turn"}
+{"source": "KIT/6/WalkInCounterClockwiseCircle03_1_poses.npz", "start_frame": 60, "stop_frame": 115, "task": "turn"}
+{"source": "KIT/6/WalkInCounterClockwiseCircle03_1_poses.npz", "start_frame": 60, "stop_frame": 120, "task": "turn"}
+{"source": "KIT/6/WalkInCounterClockwiseCircle05_1_poses.npz", "start_frame": 40, "stop_frame": 85, "task": "turn", "mirror": true}
+{"source": "KIT/6/WalkInCounterClockwiseCircle05_1_poses.npz", "start_frame": 40, "stop_frame": 80, "task": "turn", "mirror": true}
+{"source": "KIT/6/WalkInCounterClockwiseCircle05_1_poses.npz", "start_frame": 40, "stop_frame": 100, "task": "turn", "mirror": true}
+{"source": "KIT/6/WalkInCounterClockwiseCircle05_1_poses.npz", "start_frame": 40, "stop_frame": 100, "task": "turn"}
+{"source": "KIT/6/WalkInCounterClockwiseCircle05_1_poses.npz", "start_frame": 40, "stop_frame": 80, "task": "turn"}
+{"source": "KIT/6/WalkInCounterClockwiseCircle05_1_poses.npz", "start_frame": 40, "stop_frame": 85, "task": "turn"}
+{"source": "KIT/6/WalkInCounterClockwiseCircle07_1_poses.npz", "start_frame": 60, "stop_frame": 120, "task": "turn", "mirror": true}
+{"source": "KIT/6/WalkInCounterClockwiseCircle07_1_poses.npz", "start_frame": 60, "stop_frame": 120, "task": "turn"}
+{"source": "KIT/6/WalkInCounterClockwiseCircle07_1_poses.npz", "start_frame": 65, "stop_frame": 120, "task": "turn", "mirror": true}
+{"source": "KIT/6/WalkInCounterClockwiseCircle07_1_poses.npz", "start_frame": 65, "stop_frame": 120, "task": "turn"}
+{"source": "KIT/6/WalkInCounterClockwiseCircle07_1_poses.npz", "start_frame": 65, "stop_frame": 115, "task": "turn", "mirror": true}
+{"source": "KIT/6/WalkInCounterClockwiseCircle07_1_poses.npz", "start_frame": 65, "stop_frame": 115, "task": "turn"}
+{"source": "KIT/6/WalkInCounterClockwiseCircle08_1_poses.npz", "start_frame": 40, "stop_frame": 100, "task": "turn"}
+{"source": "KIT/6/WalkInCounterClockwiseCircle08_1_poses.npz", "start_frame": 40, "stop_frame": 87, "task": "turn", "mirror": true}
+{"source": "KIT/6/WalkInCounterClockwiseCircle08_1_poses.npz", "start_frame": 40, "stop_frame": 100, "task": "turn", "mirror": true}
+{"source": "KIT/6/WalkInCounterClockwiseCircle08_1_poses.npz", "start_frame": 40, "stop_frame": 87, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle01_poses.npz", "start_frame": 54, "stop_frame": 111, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle01_poses.npz", "start_frame": 54, "stop_frame": 111, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle01_poses.npz", "start_frame": 54, "stop_frame": 114, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle01_poses.npz", "start_frame": 54, "stop_frame": 114, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle01_poses.npz", "start_frame": 59, "stop_frame": 110, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle01_poses.npz", "start_frame": 59, "stop_frame": 110, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle01_poses.npz", "start_frame": 64, "stop_frame": 108, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle01_poses.npz", "start_frame": 64, "stop_frame": 108, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle02_poses.npz", "start_frame": 36, "stop_frame": 77, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle02_poses.npz", "start_frame": 36, "stop_frame": 96, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle02_poses.npz", "start_frame": 36, "stop_frame": 96, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle02_poses.npz", "start_frame": 36, "stop_frame": 77, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle02_poses.npz", "start_frame": 36, "stop_frame": 90, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle02_poses.npz", "start_frame": 36, "stop_frame": 90, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle03_poses.npz", "start_frame": 40, "stop_frame": 100, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle03_poses.npz", "start_frame": 40, "stop_frame": 94, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle03_poses.npz", "start_frame": 40, "stop_frame": 88, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle03_poses.npz", "start_frame": 40, "stop_frame": 88, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle03_poses.npz", "start_frame": 40, "stop_frame": 94, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle03_poses.npz", "start_frame": 40, "stop_frame": 100, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle04_poses.npz", "start_frame": 34, "stop_frame": 94, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle04_poses.npz", "start_frame": 34, "stop_frame": 90, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle04_poses.npz", "start_frame": 34, "stop_frame": 78, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle04_poses.npz", "start_frame": 34, "stop_frame": 90, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle04_poses.npz", "start_frame": 34, "stop_frame": 94, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle04_poses.npz", "start_frame": 34, "stop_frame": 78, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle04_poses.npz", "start_frame": 44, "stop_frame": 90, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle04_poses.npz", "start_frame": 44, "stop_frame": 90, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle07_poses.npz", "start_frame": 20, "stop_frame": 80, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle07_poses.npz", "start_frame": 20, "stop_frame": 80, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle07_poses.npz", "start_frame": 30, "stop_frame": 80, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle07_poses.npz", "start_frame": 30, "stop_frame": 80, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle10_poses.npz", "start_frame": 20, "stop_frame": 80, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle10_poses.npz", "start_frame": 20, "stop_frame": 80, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle10_poses.npz", "start_frame": 30, "stop_frame": 80, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle10_poses.npz", "start_frame": 30, "stop_frame": 53, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle10_poses.npz", "start_frame": 30, "stop_frame": 80, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle10_poses.npz", "start_frame": 30, "stop_frame": 53, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle10_poses.npz", "start_frame": 35, "stop_frame": 78, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle10_poses.npz", "start_frame": 35, "stop_frame": 78, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInCounterClockwiseCircle06_poses.npz", "start_frame": 21, "stop_frame": 81, "task": "turn"}
+{"source": "KIT/7/WalkInCounterClockwiseCircle06_poses.npz", "start_frame": 21, "stop_frame": 79, "task": "turn"}
+{"source": "KIT/7/WalkInCounterClockwiseCircle06_poses.npz", "start_frame": 31, "stop_frame": 80, "task": "turn"}
+{"source": "KIT/7/WalkInCounterClockwiseCircle06_poses.npz", "start_frame": 31, "stop_frame": 80, "task": "turn", "mirror": true}
+{"source": "KIT/8/WalkInClockwiseCircle01_poses.npz", "start_frame": 30, "stop_frame": 85, "task": "turn"}
+{"source": "KIT/8/WalkInClockwiseCircle01_poses.npz", "start_frame": 30, "stop_frame": 90, "task": "turn", "mirror": true}
+{"source": "KIT/8/WalkInClockwiseCircle01_poses.npz", "start_frame": 30, "stop_frame": 85, "task": "turn", "mirror": true}
+{"source": "KIT/8/WalkInClockwiseCircle01_poses.npz", "start_frame": 30, "stop_frame": 90, "task": "turn"}
+{"source": "KIT/8/WalkInClockwiseCircle01_poses.npz", "start_frame": 35, "stop_frame": 77, "task": "turn"}
+{"source": "KIT/8/WalkInClockwiseCircle01_poses.npz", "start_frame": 35, "stop_frame": 77, "task": "turn", "mirror": true}
+{"source": "KIT/8/WalkInClockwiseCircle06_poses.npz", "start_frame": 26, "stop_frame": 86, "task": "turn", "mirror": true}
+{"source": "KIT/8/WalkInClockwiseCircle06_poses.npz", "start_frame": 26, "stop_frame": 86, "task": "turn"}
+{"source": "KIT/8/WalkInClockwiseCircle06_poses.npz", "start_frame": 31, "stop_frame": 73, "task": "turn", "mirror": true}
+{"source": "KIT/8/WalkInClockwiseCircle06_poses.npz", "start_frame": 31, "stop_frame": 73, "task": "turn"}
+{"source": "KIT/8/WalkInCounterClockwiseCircle03_poses.npz", "start_frame": 40, "stop_frame": 97, "task": "turn"}
+{"source": "KIT/8/WalkInCounterClockwiseCircle03_poses.npz", "start_frame": 40, "stop_frame": 97, "task": "turn", "mirror": true}
+{"source": "KIT/8/WalkInCounterClockwiseCircle03_poses.npz", "start_frame": 40, "stop_frame": 100, "task": "turn"}
+{"source": "KIT/8/WalkInCounterClockwiseCircle03_poses.npz", "start_frame": 40, "stop_frame": 100, "task": "turn", "mirror": true}
+{"source": "KIT/8/WalkInCounterClockwiseCircle03_poses.npz", "start_frame": 50, "stop_frame": 98, "task": "turn", "mirror": true}
+{"source": "KIT/8/WalkInCounterClockwiseCircle03_poses.npz", "start_frame": 50, "stop_frame": 98, "task": "turn"}
+{"source": "KIT/8/WalkInCounterClockwiseCircle03_poses.npz", "start_frame": 55, "stop_frame": 95, "task": "turn"}
+{"source": "KIT/8/WalkInCounterClockwiseCircle03_poses.npz", "start_frame": 55, "stop_frame": 95, "task": "turn", "mirror": true}
+{"source": "KIT/8/WalkInCounterClockwiseCircle08_poses.npz", "start_frame": 20, "stop_frame": 90, "task": "turn"}
+{"source": "KIT/8/WalkInCounterClockwiseCircle08_poses.npz", "start_frame": 20, "stop_frame": 88, "task": "turn"}
+{"source": "KIT/8/WalkInCounterClockwiseCircle08_poses.npz", "start_frame": 35, "stop_frame": 90, "task": "turn", "mirror": true}
+{"source": "KIT/8/WalkInCounterClockwiseCircle08_poses.npz", "start_frame": 35, "stop_frame": 90, "task": "turn"}
+{"source": "KIT/8/WalkInCounterClockwiseCircle08_poses.npz", "start_frame": 59, "stop_frame": 85, "task": "turn"}
+{"source": "KIT/8/WalkInCounterClockwiseCircle08_poses.npz", "start_frame": 59, "stop_frame": 85, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle01_poses.npz", "start_frame": 70, "stop_frame": 130, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle01_poses.npz", "start_frame": 70, "stop_frame": 120, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle01_poses.npz", "start_frame": 70, "stop_frame": 120, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle01_poses.npz", "start_frame": 70, "stop_frame": 130, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle01_poses.npz", "start_frame": 75, "stop_frame": 115, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle01_poses.npz", "start_frame": 75, "stop_frame": 115, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle02_poses.npz", "start_frame": 50, "stop_frame": 110, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle02_poses.npz", "start_frame": 50, "stop_frame": 110, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle02_poses.npz", "start_frame": 60, "stop_frame": 110, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle02_poses.npz", "start_frame": 60, "stop_frame": 110, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle02_poses.npz", "start_frame": 60, "stop_frame": 100, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle02_poses.npz", "start_frame": 60, "stop_frame": 100, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle03_poses.npz", "start_frame": 50, "stop_frame": 110, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle03_poses.npz", "start_frame": 50, "stop_frame": 110, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle03_poses.npz", "start_frame": 55, "stop_frame": 105, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle03_poses.npz", "start_frame": 55, "stop_frame": 105, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle03_poses.npz", "start_frame": 57, "stop_frame": 80, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle03_poses.npz", "start_frame": 65, "stop_frame": 108, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle03_poses.npz", "start_frame": 65, "stop_frame": 108, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle04_poses.npz", "start_frame": 60, "stop_frame": 113, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle04_poses.npz", "start_frame": 60, "stop_frame": 113, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle04_poses.npz", "start_frame": 60, "stop_frame": 120, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle04_poses.npz", "start_frame": 60, "stop_frame": 120, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle04_poses.npz", "start_frame": 65, "stop_frame": 109, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle04_poses.npz", "start_frame": 65, "stop_frame": 109, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle06_poses.npz", "start_frame": 50, "stop_frame": 110, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle06_poses.npz", "start_frame": 50, "stop_frame": 98, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle06_poses.npz", "start_frame": 50, "stop_frame": 98, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle06_poses.npz", "start_frame": 50, "stop_frame": 110, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle06_poses.npz", "start_frame": 60, "stop_frame": 100, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle06_poses.npz", "start_frame": 60, "stop_frame": 100, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle07_poses.npz", "start_frame": 30, "stop_frame": 100, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle07_poses.npz", "start_frame": 30, "stop_frame": 100, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle07_poses.npz", "start_frame": 35, "stop_frame": 99, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle07_poses.npz", "start_frame": 35, "stop_frame": 99, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle07_poses.npz", "start_frame": 40, "stop_frame": 92, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle07_poses.npz", "start_frame": 40, "stop_frame": 92, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle08_poses.npz", "start_frame": 40, "stop_frame": 88, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle08_poses.npz", "start_frame": 40, "stop_frame": 106, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle08_poses.npz", "start_frame": 40, "stop_frame": 110, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle08_poses.npz", "start_frame": 40, "stop_frame": 88, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle08_poses.npz", "start_frame": 40, "stop_frame": 106, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle08_poses.npz", "start_frame": 40, "stop_frame": 110, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle08_poses.npz", "start_frame": 45, "stop_frame": 99, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle08_poses.npz", "start_frame": 45, "stop_frame": 99, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle09_poses.npz", "start_frame": 30, "stop_frame": 100, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle09_poses.npz", "start_frame": 30, "stop_frame": 100, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle09_poses.npz", "start_frame": 35, "stop_frame": 88, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle09_poses.npz", "start_frame": 35, "stop_frame": 88, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle09_poses.npz", "start_frame": 50, "stop_frame": 92, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle09_poses.npz", "start_frame": 50, "stop_frame": 92, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle10_poses.npz", "start_frame": 30, "stop_frame": 100, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle10_poses.npz", "start_frame": 30, "stop_frame": 93, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle10_poses.npz", "start_frame": 30, "stop_frame": 100, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle10_poses.npz", "start_frame": 30, "stop_frame": 93, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle10_poses.npz", "start_frame": 45, "stop_frame": 96, "task": "turn"}
+{"source": "KIT/9/WalkInClockwiseCircle10_poses.npz", "start_frame": 45, "stop_frame": 96, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle10_poses.npz", "start_frame": 50, "stop_frame": 93, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInClockwiseCircle10_poses.npz", "start_frame": 50, "stop_frame": 93, "task": "turn"}
+{"source": "KIT/9/WalkInCounterClockwiseCircle05_poses.npz", "start_frame": 30, "stop_frame": 90, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInCounterClockwiseCircle05_poses.npz", "start_frame": 30, "stop_frame": 90, "task": "turn"}
+{"source": "KIT/9/WalkInCounterClockwiseCircle08_poses.npz", "start_frame": 30, "stop_frame": 100, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInCounterClockwiseCircle08_poses.npz", "start_frame": 30, "stop_frame": 100, "task": "turn"}
+{"source": "KIT/9/WalkInCounterClockwiseCircle08_poses.npz", "start_frame": 40, "stop_frame": 93, "task": "turn"}
+{"source": "KIT/9/WalkInCounterClockwiseCircle08_poses.npz", "start_frame": 40, "stop_frame": 93, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInCounterClockwiseCircle08_poses.npz", "start_frame": 55, "stop_frame": 100, "task": "turn", "mirror": true}
+{"source": "KIT/9/WalkInCounterClockwiseCircle08_poses.npz", "start_frame": 55, "stop_frame": 100, "task": "turn"}
+{"source": "MPI_HDM05/bk/HDM_bk_01-03_02_120_poses.npz", "start_frame": 246, "stop_frame": 299, "task": "turn", "mirror": true}
+{"source": "MPI_HDM05/bk/HDM_bk_01-03_02_120_poses.npz", "start_frame": 246, "stop_frame": 316, "task": "turn", "mirror": true}
+{"source": "MPI_HDM05/bk/HDM_bk_01-03_02_120_poses.npz", "start_frame": 246, "stop_frame": 310, "task": "turn", "mirror": true}
+{"source": "MPI_HDM05/bk/HDM_bk_01-03_02_120_poses.npz", "start_frame": 246, "stop_frame": 310, "task": "turn"}
+{"source": "MPI_HDM05/bk/HDM_bk_01-03_02_120_poses.npz", "start_frame": 246, "stop_frame": 299, "task": "turn"}
+{"source": "MPI_HDM05/bk/HDM_bk_01-03_02_120_poses.npz", "start_frame": 246, "stop_frame": 316, "task": "turn"}
+{"source": "MPI_HDM05/bk/HDM_bk_01-03_02_120_poses.npz", "start_frame": 269, "stop_frame": 295, "task": "turn", "mirror": true}
+{"source": "MPI_HDM05/bk/HDM_bk_01-03_02_120_poses.npz", "start_frame": 269, "stop_frame": 295, "task": "turn"}
+{"source": "MPI_HDM05/dg/HDM_dg_01-03_02_120_poses.npz", "start_frame": 83, "stop_frame": 150, "task": "turn", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_01-03_02_120_poses.npz", "start_frame": 83, "stop_frame": 150, "task": "turn"}
+{"source": "MPI_HDM05/dg/HDM_dg_01-03_02_120_poses.npz", "start_frame": 88, "stop_frame": 132, "task": "turn"}
+{"source": "MPI_HDM05/dg/HDM_dg_01-03_02_120_poses.npz", "start_frame": 88, "stop_frame": 132, "task": "turn", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_01-03_02_120_poses.npz", "start_frame": 110, "stop_frame": 140, "task": "turn"}
+{"source": "MPI_HDM05/dg/HDM_dg_01-03_02_120_poses.npz", "start_frame": 110, "stop_frame": 140, "task": "turn", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 113, "stop_frame": 173, "task": "turn"}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 113, "stop_frame": 173, "task": "turn", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 113, "stop_frame": 156, "task": "turn"}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 113, "stop_frame": 156, "task": "turn", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 128, "stop_frame": 168, "task": "turn", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 128, "stop_frame": 168, "task": "turn"}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 135, "stop_frame": 167, "task": "turn", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 135, "stop_frame": 167, "task": "turn"}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 148, "stop_frame": 171, "task": "turn"}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 148, "stop_frame": 171, "task": "turn", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 173, "stop_frame": 243, "task": "turn", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 173, "stop_frame": 241, "task": "turn", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 173, "stop_frame": 215, "task": "turn"}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 173, "stop_frame": 241, "task": "turn"}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 173, "stop_frame": 195, "task": "turn", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 173, "stop_frame": 215, "task": "turn", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 173, "stop_frame": 243, "task": "turn"}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 173, "stop_frame": 195, "task": "turn"}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 178, "stop_frame": 238, "task": "turn", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 178, "stop_frame": 226, "task": "turn"}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 178, "stop_frame": 226, "task": "turn", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 178, "stop_frame": 238, "task": "turn"}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 202, "stop_frame": 227, "task": "turn"}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 202, "stop_frame": 227, "task": "turn", "mirror": true}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 207, "stop_frame": 240, "task": "turn"}
+{"source": "MPI_HDM05/dg/HDM_dg_06-02_01_120_poses.npz", "start_frame": 208, "stop_frame": 237, "task": "turn"}
+{"source": "SFU/0005/0005_Walking001_poses.npz", "start_frame": 410, "stop_frame": 490, "task": "turn", "mirror": true}
+{"source": "SFU/0005/0005_Walking001_poses.npz", "start_frame": 410, "stop_frame": 490, "task": "turn"}
+{"source": "SFU/0005/0005_Walking001_poses.npz", "start_frame": 430, "stop_frame": 485, "task": "turn", "mirror": true}
+{"source": "SFU/0005/0005_Walking001_poses.npz", "start_frame": 430, "stop_frame": 485, "task": "turn"}
+{"source": "SFU/0005/0005_Walking001_poses.npz", "start_frame": 435, "stop_frame": 482, "task": "turn", "mirror": true}
+{"source": "SFU/0005/0005_Walking001_poses.npz", "start_frame": 435, "stop_frame": 482, "task": "turn"}
+{"source": "SFU/0005/0005_Walking001_poses.npz", "start_frame": 530, "stop_frame": 590, "task": "turn", "mirror": true}
+{"source": "SFU/0005/0005_Walking001_poses.npz", "start_frame": 530, "stop_frame": 590, "task": "turn"}
+{"source": "SFU/0005/0005_Walking001_poses.npz", "start_frame": 540, "stop_frame": 571, "task": "turn"}
+{"source": "SFU/0005/0005_Walking001_poses.npz", "start_frame": 540, "stop_frame": 586, "task": "turn"}
+{"source": "SFU/0005/0005_Walking001_poses.npz", "start_frame": 540, "stop_frame": 571, "task": "turn", "mirror": true}
+{"source": "SFU/0005/0005_Walking001_poses.npz", "start_frame": 540, "stop_frame": 586, "task": "turn", "mirror": true}
+{"source": "SFU/0005/0005_Walking001_poses.npz", "start_frame": 542, "stop_frame": 565, "task": "turn"}
+{"source": "SFU/0005/0005_Walking001_poses.npz", "start_frame": 542, "stop_frame": 565, "task": "turn", "mirror": true}
+{"source": "SFU/0005/0005_Walking001_poses.npz", "start_frame": 545, "stop_frame": 586, "task": "turn", "mirror": true}
+{"source": "SFU/0005/0005_Walking001_poses.npz", "start_frame": 545, "stop_frame": 586, "task": "turn"}
+{"source": "TotalCapture/s3/walking1_poses.npz", "start_frame": 960, "stop_frame": 1030, "task": "turn", "mirror": true}
+{"source": "TotalCapture/s3/walking1_poses.npz", "start_frame": 960, "stop_frame": 1018, "task": "turn"}
+{"source": "TotalCapture/s3/walking1_poses.npz", "start_frame": 960, "stop_frame": 1018, "task": "turn", "mirror": true}
+{"source": "TotalCapture/s3/walking1_poses.npz", "start_frame": 960, "stop_frame": 1030, "task": "turn"}
+{"source": "TotalCapture/s3/walking1_poses.npz", "start_frame": 989, "stop_frame": 1022, "task": "turn", "mirror": true}
+{"source": "TotalCapture/s3/walking1_poses.npz", "start_frame": 989, "stop_frame": 1022, "task": "turn"}
+{"source": "TotalCapture/s3/walking1_poses.npz", "start_frame": 1030, "stop_frame": 1090, "task": "turn"}
+{"source": "TotalCapture/s3/walking1_poses.npz", "start_frame": 1030, "stop_frame": 1073, "task": "turn", "mirror": true}
+{"source": "TotalCapture/s3/walking1_poses.npz", "start_frame": 1030, "stop_frame": 1073, "task": "turn"}
+{"source": "TotalCapture/s3/walking1_poses.npz", "start_frame": 1030, "stop_frame": 1090, "task": "turn", "mirror": true}
+{"source": "TotalCapture/s3/walking1_poses.npz", "start_frame": 1050, "stop_frame": 1090, "task": "turn"}
+{"source": "TotalCapture/s3/walking1_poses.npz", "start_frame": 1050, "stop_frame": 1090, "task": "turn", "mirror": true}
+{"source": "TotalCapture/s3/walking1_poses.npz", "start_frame": 1062, "stop_frame": 1085, "task": "turn"}
+{"source": "TotalCapture/s3/walking1_poses.npz", "start_frame": 1062, "stop_frame": 1090, "task": "turn", "mirror": true}
+{"source": "TotalCapture/s3/walking1_poses.npz", "start_frame": 1062, "stop_frame": 1085, "task": "turn", "mirror": true}
+{"source": "TotalCapture/s3/walking1_poses.npz", "start_frame": 1062, "stop_frame": 1090, "task": "turn"}
+{"source": "TotalCapture/s3/walking2_poses.npz", "start_frame": 141, "stop_frame": 201, "task": "turn"}
+{"source": "TotalCapture/s3/walking2_poses.npz", "start_frame": 141, "stop_frame": 201, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub010/0027_circle_walk_poses.npz", "start_frame": 102, "stop_frame": 162, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub010/0027_circle_walk_poses.npz", "start_frame": 102, "stop_frame": 162, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 10, "stop_frame": 78, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 10, "stop_frame": 80, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 10, "stop_frame": 78, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 10, "stop_frame": 80, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 15, "stop_frame": 74, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 15, "stop_frame": 74, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 25, "stop_frame": 77, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 25, "stop_frame": 77, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 54, "stop_frame": 78, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 54, "stop_frame": 78, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 58, "stop_frame": 80, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 58, "stop_frame": 79, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 58, "stop_frame": 80, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 58, "stop_frame": 79, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 170, "stop_frame": 230, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 183, "stop_frame": 213, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 270, "stop_frame": 360, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 270, "stop_frame": 360, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 285, "stop_frame": 360, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 285, "stop_frame": 360, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 295, "stop_frame": 324, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 295, "stop_frame": 324, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 300, "stop_frame": 349, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 300, "stop_frame": 349, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 327, "stop_frame": 353, "task": "turn"}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 327, "stop_frame": 353, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 328, "stop_frame": 356, "task": "turn", "mirror": true}
+{"source": "BioMotionLab_NTroje/rub026/0027_circle_walk_poses.npz", "start_frame": 328, "stop_frame": 356, "task": "turn"}
+{"source": "KIT/10/WalkInClockwiseCircle01_poses.npz", "start_frame": 30, "stop_frame": 90, "task": "turn"}
+{"source": "KIT/10/WalkInClockwiseCircle01_poses.npz", "start_frame": 30, "stop_frame": 73, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInClockwiseCircle01_poses.npz", "start_frame": 30, "stop_frame": 90, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInClockwiseCircle01_poses.npz", "start_frame": 30, "stop_frame": 73, "task": "turn"}
+{"source": "KIT/10/WalkInClockwiseCircle01_poses.npz", "start_frame": 35, "stop_frame": 81, "task": "turn"}
+{"source": "KIT/10/WalkInClockwiseCircle01_poses.npz", "start_frame": 35, "stop_frame": 89, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInClockwiseCircle01_poses.npz", "start_frame": 35, "stop_frame": 81, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInClockwiseCircle01_poses.npz", "start_frame": 35, "stop_frame": 89, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle07_poses.npz", "start_frame": 20, "stop_frame": 80, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle07_poses.npz", "start_frame": 20, "stop_frame": 80, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle07_poses.npz", "start_frame": 25, "stop_frame": 65, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle07_poses.npz", "start_frame": 25, "stop_frame": 65, "task": "turn"}
+{"source": "KIT/10/WalkInCounterClockwiseCircle07_poses.npz", "start_frame": 30, "stop_frame": 76, "task": "turn", "mirror": true}
+{"source": "KIT/10/WalkInCounterClockwiseCircle07_poses.npz", "start_frame": 30, "stop_frame": 76, "task": "turn"}
+{"source": "KIT/12/WalkInClockwiseCircle11_poses.npz", "start_frame": 30, "stop_frame": 90, "task": "turn", "mirror": true}
+{"source": "KIT/12/WalkInClockwiseCircle11_poses.npz", "start_frame": 30, "stop_frame": 90, "task": "turn"}
+{"source": "KIT/12/WalkInClockwiseCircle11_poses.npz", "start_frame": 35, "stop_frame": 76, "task": "turn"}
+{"source": "KIT/12/WalkInClockwiseCircle11_poses.npz", "start_frame": 35, "stop_frame": 83, "task": "turn"}
+{"source": "KIT/12/WalkInClockwiseCircle11_poses.npz", "start_frame": 35, "stop_frame": 76, "task": "turn", "mirror": true}
+{"source": "KIT/12/WalkInClockwiseCircle11_poses.npz", "start_frame": 35, "stop_frame": 83, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle05_poses.npz", "start_frame": 40, "stop_frame": 100, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle05_poses.npz", "start_frame": 40, "stop_frame": 100, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle05_poses.npz", "start_frame": 45, "stop_frame": 99, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle05_poses.npz", "start_frame": 45, "stop_frame": 99, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle09_poses.npz", "start_frame": 20, "stop_frame": 80, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle09_poses.npz", "start_frame": 20, "stop_frame": 74, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInClockwiseCircle09_poses.npz", "start_frame": 20, "stop_frame": 80, "task": "turn"}
+{"source": "KIT/7/WalkInClockwiseCircle09_poses.npz", "start_frame": 20, "stop_frame": 74, "task": "turn"}
+{"source": "KIT/7/WalkInCounterClockwiseCircle02_poses.npz", "start_frame": 50, "stop_frame": 110, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInCounterClockwiseCircle02_poses.npz", "start_frame": 50, "stop_frame": 110, "task": "turn"}
+{"source": "KIT/7/WalkInCounterClockwiseCircle02_poses.npz", "start_frame": 50, "stop_frame": 98, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInCounterClockwiseCircle02_poses.npz", "start_frame": 50, "stop_frame": 98, "task": "turn"}
+{"source": "KIT/7/WalkInCounterClockwiseCircle02_poses.npz", "start_frame": 65, "stop_frame": 109, "task": "turn", "mirror": true}
+{"source": "KIT/7/WalkInCounterClockwiseCircle02_poses.npz", "start_frame": 65, "stop_frame": 109, "task": "turn"}
+{"source": "KIT/8/WalkInCounterClockwiseCircle09_poses.npz", "start_frame": 40, "stop_frame": 100, "task": "turn", "mirror": true}
+{"source": "KIT/8/WalkInCounterClockwiseCircle09_poses.npz", "start_frame": 40, "stop_frame": 100, "task": "turn"}
+{"source": "KIT/8/WalkInCounterClockwiseCircle09_poses.npz", "start_frame": 45, "stop_frame": 92, "task": "turn"}
+{"source": "KIT/8/WalkInCounterClockwiseCircle09_poses.npz", "start_frame": 45, "stop_frame": 92, "task": "turn", "mirror": true}
+{"source": "TotalCapture/s2/walking1_poses.npz", "start_frame": 651, "stop_frame": 711, "task": "turn", "mirror": true}
+{"source": "TotalCapture/s2/walking1_poses.npz", "start_frame": 651, "stop_frame": 711, "task": "turn"}
+{"source": "ACCAD/Female1Walking_c3d/B15 - walk turn around (same direction)_poses.npz", "start_frame": 56, "stop_frame": 96, "task": "walk"}
+{"source": "BMLmovi/Subject_53_F_MoSh/Subject_53_F_13_poses.npz", "start_frame": 66, "stop_frame": 106, "task": "walk"}
+{"source": "BioMotionLab_NTroje/rub022/0012_knocking1_poses.npz", "start_frame": 0, "stop_frame": 45, "task": "walk"}
+{"source": "BioMotionLab_NTroje/rub067/0017_lifting_light1_poses.npz", "start_frame": 94, "stop_frame": 135, "task": "walk"}
+{"source": "BioMotionLab_NTroje/rub073/0015_sitting1_poses.npz", "start_frame": 1, "stop_frame": 46, "task": "walk"}
+{"source": "BioMotionLab_NTroje/rub084/0016_sitting2_poses.npz", "start_frame": 127, "stop_frame": 167, "task": "walk"}
+{"source": "BioMotionLab_NTroje/rub087/0020_lifting_heavy2_poses.npz", "start_frame": 0, "stop_frame": 48, "task": "walk"}
+{"source": "BioMotionLab_NTroje/rub099/0018_lifting_light2_poses.npz", "start_frame": 0, "stop_frame": 40, "task": "walk"}
+{"source": "BioMotionLab_NTroje/rub101/0014_sitting1_poses.npz", "start_frame": 138, "stop_frame": 179, "task": "walk"}
+{"source": "BioMotionLab_NTroje/rub105/0016_sitting2_poses.npz", "start_frame": 139, "stop_frame": 184, "task": "walk"}
+{"source": "CMU/105/105_10_poses.npz", "start_frame": 372, "stop_frame": 412, "task": "walk"}
+{"source": "CMU/105/105_17_poses.npz", "start_frame": 161, "stop_frame": 201, "task": "walk"}
+{"source": "CMU/105/105_29_poses.npz", "start_frame": 268, "stop_frame": 308, "task": "walk"}
+{"source": "CMU/105/105_30_poses.npz", "start_frame": 328, "stop_frame": 368, "task": "walk"}
+{"source": "CMU/111/111_34_poses.npz", "start_frame": 80, "stop_frame": 120, "task": "walk"}
+{"source": "CMU/132/132_37_poses.npz", "start_frame": 545, "stop_frame": 585, "task": "walk"}
+{"source": "CMU/136/136_24_poses.npz", "start_frame": 33, "stop_frame": 153, "task": "walk"}
+{"source": "CMU/138/138_12_poses.npz", "start_frame": 0, "stop_frame": 54, "task": "walk"}
+{"source": "CMU/142/142_01_poses.npz", "start_frame": 746, "stop_frame": 786, "task": "walk"}
+{"source": "CMU/142/142_06_poses.npz", "start_frame": 51, "stop_frame": 91, "task": "walk"}
+{"source": "CMU/142/142_06_poses.npz", "start_frame": 146, "stop_frame": 196, "task": "walk"}
+{"source": "CMU/142/142_08_poses.npz", "start_frame": 53, "stop_frame": 98, "task": "walk"}
+{"source": "CMU/142/142_13_poses.npz", "start_frame": 431, "stop_frame": 551, "task": "walk"}
+{"source": "CMU/15/15_14_poses.npz", "start_frame": 265, "stop_frame": 325, "task": "walk"}
+{"source": "CMU/27/27_01_poses.npz", "start_frame": 0, "stop_frame": 75, "task": "walk"}
+{"source": "CMU/35/35_08_poses.npz", "start_frame": 0, "stop_frame": 75, "task": "walk"}
+{"source": "CMU/35/35_11_poses.npz", "start_frame": 0, "stop_frame": 64, "task": "walk"}
+{"source": "CMU/35/35_33_poses.npz", "start_frame": 0, "stop_frame": 70, "task": "walk"}
+{"source": "CMU/39/39_02_poses.npz", "start_frame": 0, "stop_frame": 66, "task": "walk"}
+{"source": "CMU/39/39_06_poses.npz", "start_frame": 5, "stop_frame": 50, "task": "walk"}
+{"source": "CMU/41/41_05_poses.npz", "start_frame": 711, "stop_frame": 751, "task": "walk"}
+{"source": "CMU/73/73_01_poses.npz", "start_frame": 52, "stop_frame": 107, "task": "walk"}
+{"source": "CMU/77/77_28_poses.npz", "start_frame": 198, "stop_frame": 263, "task": "walk"}
+{"source": "CMU/82/82_12_poses.npz", "start_frame": 0, "stop_frame": 45, "task": "walk"}
+{"source": "CMU/91/91_17_poses.npz", "start_frame": 161, "stop_frame": 201, "task": "walk"}
+{"source": "EKUT/234/WSTR03_poses.npz", "start_frame": 32, "stop_frame": 87, "task": "walk"}
+{"source": "EKUT/234/WSTR05_J0Yfi7a_poses.npz", "start_frame": 36, "stop_frame": 91, "task": "walk"}
+{"source": "EKUT/300/PushBK_13_poses.npz", "start_frame": 0, "stop_frame": 40, "task": "walk"}
+{"source": "EKUT/300/PushBK_14_poses.npz", "start_frame": 15, "stop_frame": 60, "task": "walk"}
+{"source": "Eyes_Japan_Dataset/hamada/accident-08-damage rightfoot-hamada_poses.npz", "start_frame": 267, "stop_frame": 307, "task": "walk"}
+{"source": "KIT/205/walking_medium09_poses.npz", "start_frame": 16, "stop_frame": 56, "task": "walk"}
+{"source": "KIT/317/go_over_beam05_poses.npz", "start_frame": 34, "stop_frame": 79, "task": "walk"}
+{"source": "KIT/348/walking_slow05_poses.npz", "start_frame": 36, "stop_frame": 81, "task": "walk"}
+{"source": "KIT/7/WalkingStraightForwards02_poses.npz", "start_frame": 31, "stop_frame": 71, "task": "walk"}
+{"source": "KIT/8/WalkingStraightForwards05_poses.npz", "start_frame": 54, "stop_frame": 99, "task": "walk"}
+{"source": "KIT/9/WalkingStraightForwards03_poses.npz", "start_frame": 43, "stop_frame": 83, "task": "walk"}
+{"source": "KIT/9/WalkingStraightForwards04_poses.npz", "start_frame": 31, "stop_frame": 81, "task": "walk"}
+{"source": "MPI_HDM05/dg/HDM_dg_01-01_04_120_poses.npz", "start_frame": 708, "stop_frame": 748, "task": "walk"}
+{"source": "MPI_HDM05/mm/HDM_mm_01-01_01_120_poses.npz", "start_frame": 789, "stop_frame": 834, "task": "walk"}
+{"source": "MPI_HDM05/tr/HDM_tr_05-03_03_120_poses.npz", "start_frame": 101, "stop_frame": 141, "task": "walk"}
+{"source": "ACCAD/Female1Walking_c3d/B1 - stand to walk_poses.npz", "start_frame": 31, "stop_frame": 111, "task": "walk"}
+{"source": "BMLmovi/Subject_85_F_MoSh/Subject_85_F_14_poses.npz", "start_frame": 80, "stop_frame": 127, "task": "walk"}
+{"source": "BioMotionLab_NTroje/rub048/0014_knocking2_poses.npz", "start_frame": 0, "stop_frame": 50, "task": "walk"}
+{"source": "BioMotionLab_NTroje/rub090/0015_sitting1_poses.npz", "start_frame": 116, "stop_frame": 156, "task": "walk"}
+{"source": "BioMotionLab_NTroje/rub108/0014_knocking2_poses.npz", "start_frame": 0, "stop_frame": 49, "task": "walk"}
+{"source": "CMU/123/123_09_poses.npz", "start_frame": 52, "stop_frame": 117, "task": "walk"}
+{"source": "CMU/132/132_18_poses.npz", "start_frame": 29, "stop_frame": 70, "task": "walk"}
+{"source": "CMU/15/15_03_poses.npz", "start_frame": 0, "stop_frame": 76, "task": "walk"}
+{"source": "CMU/15/15_03_poses.npz", "start_frame": 122, "stop_frame": 182, "task": "walk"}
+{"source": "CMU/15/15_03_poses.npz", "start_frame": 266, "stop_frame": 341, "task": "walk"}
+{"source": "CMU/15/15_03_poses.npz", "start_frame": 397, "stop_frame": 477, "task": "walk"}
+{"source": "CMU/15/15_03_poses.npz", "start_frame": 534, "stop_frame": 619, "task": "walk"}
+{"source": "CMU/15/15_03_poses.npz", "start_frame": 668, "stop_frame": 708, "task": "walk"}
+{"source": "CMU/15/15_03_poses.npz", "start_frame": 708, "stop_frame": 756, "task": "walk"}
+{"source": "CMU/15/15_03_poses.npz", "start_frame": 807, "stop_frame": 887, "task": "walk"}
+{"source": "CMU/15/15_03_poses.npz", "start_frame": 943, "stop_frame": 1028, "task": "walk"}
+{"source": "CMU/15/15_03_poses.npz", "start_frame": 1929, "stop_frame": 1984, "task": "walk"}
+{"source": "CMU/29/29_01_poses.npz", "start_frame": 32, "stop_frame": 72, "task": "walk"}
+{"source": "CMU/32/32_01_poses.npz", "start_frame": 29, "stop_frame": 69, "task": "walk"}
+{"source": "CMU/35/35_02_poses.npz", "start_frame": 0, "stop_frame": 67, "task": "walk"}
+{"source": "CMU/35/35_34_poses.npz", "start_frame": 0, "stop_frame": 69, "task": "walk"}
+{"source": "CMU/38/38_01_poses.npz", "start_frame": 10, "stop_frame": 58, "task": "walk"}
+{"source": "CMU/39/39_09_poses.npz", "start_frame": 0, "stop_frame": 65, "task": "walk"}
+{"source": "CMU/40/40_02_poses.npz", "start_frame": 26, "stop_frame": 71, "task": "walk"}
+{"source": "CMU/70/70_02_poses.npz", "start_frame": 50, "stop_frame": 100, "task": "walk"}
+{"source": "CMU/73/73_08_poses.npz", "start_frame": 83, "stop_frame": 133, "task": "walk"}
+{"source": "CMU/73/73_09_poses.npz", "start_frame": 57, "stop_frame": 117, "task": "walk"}
+{"source": "CMU/82/82_13_poses.npz", "start_frame": 0, "stop_frame": 55, "task": "walk"}
+{"source": "CMU/91/91_29_poses.npz", "start_frame": 104, "stop_frame": 144, "task": "walk"}
+{"source": "EKUT/125/WSTR2_poses.npz", "start_frame": 32, "stop_frame": 97, "task": "walk"}
+{"source": "EKUT/234/WSTR02_poses.npz", "start_frame": 38, "stop_frame": 92, "task": "walk"}
+{"source": "EKUT/234/WSTR04_poses.npz", "start_frame": 40, "stop_frame": 88, "task": "walk"}
+{"source": "EKUT/300/PushBeamPedar_09_poses.npz", "start_frame": 0, "stop_frame": 50, "task": "walk"}
+{"source": "KIT/11/WalkingStraightForwards05_poses.npz", "start_frame": 18, "stop_frame": 58, "task": "walk"}
+{"source": "KIT/205/walking_medium01_poses.npz", "start_frame": 29, "stop_frame": 74, "task": "walk"}
+{"source": "KIT/317/step_over_gap05_poses.npz", "start_frame": 7, "stop_frame": 52, "task": "walk"}
+{"source": "KIT/317/step_over_gap09_poses.npz", "start_frame": 31, "stop_frame": 81, "task": "walk"}
+{"source": "KIT/348/walking_medium04_poses.npz", "start_frame": 30, "stop_frame": 75, "task": "walk"}
+{"source": "KIT/348/walking_slow09_poses.npz", "start_frame": 50, "stop_frame": 90, "task": "walk"}
+{"source": "KIT/424/walking_fast05_poses.npz", "start_frame": 5, "stop_frame": 45, "task": "walk"}
+{"source": "KIT/513/balance_on_beam01_poses.npz", "start_frame": 76, "stop_frame": 121, "task": "walk"}
+{"source": "KIT/513/balance_on_beam02_poses.npz", "start_frame": 64, "stop_frame": 129, "task": "walk"}
+{"source": "KIT/7/WalkingStraightForwards05_poses.npz", "start_frame": 33, "stop_frame": 83, "task": "walk"}
+{"source": "MPI_HDM05/mm/HDM_mm_01-01_03_120_poses.npz", "start_frame": 102, "stop_frame": 162, "task": "walk"}
+{"source": "MPI_HDM05/mm/HDM_mm_01-01_03_120_poses.npz", "start_frame": 678, "stop_frame": 737, "task": "walk"}
+{"source": "MPI_HDM05/tr/HDM_tr_01-01_03_120_poses.npz", "start_frame": 122, "stop_frame": 187, "task": "walk"}
+{"source": "MPI_HDM05/tr/HDM_tr_01-01_03_120_poses.npz", "start_frame": 791, "stop_frame": 841, "task": "walk"}
+{"source": "MPI_HDM05/tr/HDM_tr_01-01_03_120_poses.npz", "start_frame": 926, "stop_frame": 995, "task": "walk"}
+{"source": "MPI_HDM05/tr/HDM_tr_01-01_03_120_poses.npz", "start_frame": 1182, "stop_frame": 1232, "task": "walk"}
+{"source": "MPI_HDM05/tr/HDM_tr_01-04_01_120_poses.npz", "start_frame": 93, "stop_frame": 143, "task": "walk"}
+{"source": "MPI_HDM05/tr/HDM_tr_01-04_01_120_poses.npz", "start_frame": 444, "stop_frame": 499, "task": "walk"}
+{"source": "MPI_HDM05/tr/HDM_tr_01-04_01_120_poses.npz", "start_frame": 607, "stop_frame": 662, "task": "walk"}
+{"source": "MPI_HDM05/tr/HDM_tr_01-04_01_120_poses.npz", "start_frame": 957, "stop_frame": 1017, "task": "walk"}
+{"source": "BMLmovi/Subject_16_F_MoSh/Subject_16_F_17_poses.npz", "start_frame": 8, "stop_frame": 48, "task": "wave"}
+{"source": "BMLmovi/Subject_27_F_MoSh/Subject_27_F_1_poses.npz", "start_frame": 18, "stop_frame": 58, "task": "wave"}
+{"source": "BMLmovi/Subject_29_F_MoSh/Subject_29_F_6_poses.npz", "start_frame": 8, "stop_frame": 48, "task": "wave"}
+{"source": "BMLmovi/Subject_40_F_MoSh/Subject_40_F_10_poses.npz", "start_frame": 16, "stop_frame": 66, "task": "wave"}
+{"source": "BMLmovi/Subject_48_F_MoSh/Subject_48_F_2_poses.npz", "start_frame": 12, "stop_frame": 62, "task": "wave"}
+{"source": "BMLmovi/Subject_59_F_MoSh/Subject_59_F_5_poses.npz", "start_frame": 16, "stop_frame": 66, "task": "wave"}
+{"source": "BMLmovi/Subject_5_F_MoSh/Subject_5_F_9_poses.npz", "start_frame": 4, "stop_frame": 44, "task": "wave"}
+{"source": "BMLmovi/Subject_67_F_MoSh/Subject_67_F_17_poses.npz", "start_frame": 12, "stop_frame": 62, "task": "wave"}
+{"source": "BMLmovi/Subject_72_F_MoSh/Subject_72_F_14_poses.npz", "start_frame": 20, "stop_frame": 60, "task": "wave"}
+{"source": "BMLmovi/Subject_75_F_MoSh/Subject_75_F_18_poses.npz", "start_frame": 16, "stop_frame": 66, "task": "wave"}
+{"source": "BMLmovi/Subject_86_F_MoSh/Subject_86_F_15_poses.npz", "start_frame": 16, "stop_frame": 56, "task": "wave"}
+{"source": "BMLmovi/Subject_87_F_MoSh/Subject_87_F_18_poses.npz", "start_frame": 16, "stop_frame": 56, "task": "wave"}
+{"source": "Eyes_Japan_Dataset/aita/greeting-02-bye-aita_poses.npz", "start_frame": 77, "stop_frame": 117, "task": "wave"}
+{"source": "Eyes_Japan_Dataset/aita/greeting-02-bye-aita_poses.npz", "start_frame": 166, "stop_frame": 206, "task": "wave"}
+{"source": "Eyes_Japan_Dataset/hamada/greeting-03-election-hamada_poses.npz", "start_frame": 98, "stop_frame": 198, "task": "wave"}
+{"source": "Eyes_Japan_Dataset/hamada/greeting-03-election-hamada_poses.npz", "start_frame": 213, "stop_frame": 313, "task": "wave"}
+{"source": "Eyes_Japan_Dataset/hamada/greeting-03-election-hamada_poses.npz", "start_frame": 369, "stop_frame": 409, "task": "wave"}
+{"source": "Eyes_Japan_Dataset/kaiwa/gesture_etc-38-hand language-kaiwa_poses.npz", "start_frame": 183, "stop_frame": 263, "task": "wave"}
+{"source": "HumanEva/S1/Gestures_1_poses.npz", "start_frame": 144, "stop_frame": 194, "task": "wave"}
+{"source": "HumanEva/S1/Gestures_1_poses.npz", "start_frame": 196, "stop_frame": 246, "task": "wave"}
+{"source": "HumanEva/S1/Gestures_1_poses.npz", "start_frame": 283, "stop_frame": 333, "task": "wave"}
+{"source": "HumanEva/S1/Gestures_1_poses.npz", "start_frame": 387, "stop_frame": 447, "task": "wave"}
+{"source": "HumanEva/S1/Gestures_3_poses.npz", "start_frame": 49, "stop_frame": 99, "task": "wave"}
+{"source": "HumanEva/S1/Gestures_3_poses.npz", "start_frame": 142, "stop_frame": 182, "task": "wave"}
+{"source": "HumanEva/S1/Gestures_3_poses.npz", "start_frame": 221, "stop_frame": 271, "task": "wave"}
+{"source": "HumanEva/S1/Gestures_3_poses.npz", "start_frame": 273, "stop_frame": 313, "task": "wave"}
+{"source": "KIT/3/wave_right11_poses.npz", "start_frame": 20, "stop_frame": 100, "task": "wave"}
+{"source": "KIT/3/wave_right12_poses.npz", "start_frame": 32, "stop_frame": 112, "task": "wave"}
+{"source": "KIT/3/wave_right13_poses.npz", "start_frame": 12, "stop_frame": 92, "task": "wave"}
+{"source": "KIT/3/wave_right14_poses.npz", "start_frame": 12, "stop_frame": 112, "task": "wave"}
+{"source": "KIT/3/wave_right15_poses.npz", "start_frame": 12, "stop_frame": 112, "task": "wave"}
+{"source": "KIT/572/wave_right11_poses.npz", "start_frame": 73, "stop_frame": 133, "task": "wave"}
+{"source": "KIT/572/wave_right12_poses.npz", "start_frame": 48, "stop_frame": 168, "task": "wave"}
+{"source": "KIT/572/wave_right14_poses.npz", "start_frame": 52, "stop_frame": 152, "task": "wave"}
+{"source": "BMLmovi/Subject_20_F_MoSh/Subject_20_F_7_poses.npz", "start_frame": 8, "stop_frame": 48, "task": "wave"}
+{"source": "HumanEva/S3/Gestures_3_poses.npz", "start_frame": 75, "stop_frame": 115, "task": "wave"}
+{"source": "HumanEva/S3/Gestures_3_poses.npz", "start_frame": 159, "stop_frame": 199, "task": "wave"}
+{"source": "KIT/572/wave_right15_poses.npz", "start_frame": 56, "stop_frame": 156, "task": "wave"}

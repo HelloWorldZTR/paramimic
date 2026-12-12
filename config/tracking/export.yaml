@@ -1,0 +1,8 @@
+# Export a trained SuperMimic tracker checkpoint to a standalone TorchScript actor.
+defaults:
+  - common
+  - _self_
+
+stage: export
+checkpoint: ???
+output: outputs/tracking/actor

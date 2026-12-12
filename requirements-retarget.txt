@@ -1,0 +1,9 @@
+# Default PA retargeting (pa=enabled, optimizer=gauss_newton) also requires
+# a C++17 compiler (CXX) and Eigen3 headers (EIGEN_INCLUDE_DIR). Pass
+# pa=lbfgsb to run pure-Python SciPy optimization without C++/Eigen.
+-r requirements.txt
+mujoco==3.5.0
+mink==1.3.0
+scipy>=1.15.3
+qpsolvers==4.13.0
+daqp>=0.10,<0.11

@@ -1,0 +1,5 @@
+# Deep-narrow framewise concatenation baseline.
+_target_: paramimic.models.mlp.WholeBodyMLPControl
+condition_width: 128
+command_hidden_width: 256
+residual_hidden_widths: [448, 384]

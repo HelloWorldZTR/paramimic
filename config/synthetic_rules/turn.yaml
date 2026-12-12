@@ -1,0 +1,53 @@
+defaults:
+  - walk
+  - _self_
+
+# Reuse ordinary-gait measurements from walk, omitting its straight-line checks.
+rules:
+  minimum_frames: 60
+  maximum_frames: 120
+  search_stride: 10
+  minimum_mean_speed_m_s: 0.40
+  maximum_mean_speed_m_s: 1.40
+  minimum_forward_speed_m_s: 0.25
+  maximum_speed_profile_cv: 0.18
+  minimum_relative_speed: 0.60
+  maximum_forward_direction_error_deg: 25.0
+  maximum_torso_tilt_deg: 20.0
+  maximum_flight_fraction: 0.05
+  arc_smooth_frames: 15
+  arc_blocks: 5
+  maximum_radial_rmse_m: 0.025
+  maximum_relative_radial_rmse: 0.04
+  maximum_radial_error_m: 0.07
+  maximum_phase_linearity_error_fraction: 0.08
+  minimum_block_turn_fraction: 0.10
+  maximum_block_turn_fraction: 0.30
+  minimum_relative_turn_rate: 0.25
+  minimum_continuous_turning_fraction: 0.85
+  minimum_turn_direction_consistency: 0.95
+  maximum_tangent_error_rad: 0.30
+  maximum_body_circle_angle_difference_rad: 0.25
+  maximum_path_circle_angle_difference_rad: 0.20
+  raised_wrist_height_m: 0.20
+  maximum_raised_wrist_fraction: 0.10
+
+# Parents still require at least 60 frames. Children retain all quality gates.
+augmentation:
+  enabled: true
+  minimum_frames: 40
+  maximum_frames: 120
+  search_stride_frames: 5
+  target_angles_deg: [30, 45, 60, 75, 90, 120, 150, 180]
+  angle_tolerance_deg: 5.0
+  maximum_parent_radius_error_fraction: 0.10
+
+  # Append shorter crops; preserve the existing 40+ frame search unchanged.
+  short_subarcs:
+    enabled: true
+    minimum_frames: 20
+    maximum_frames: 39
+    search_stride_frames: 1
+    target_angles_deg: [20, 25, 30, 40, 45, 60]
+    angle_tolerance_deg: 3.0
+    maximum_parent_radius_error_fraction: 0.10

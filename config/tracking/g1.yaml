@@ -1,0 +1,3 @@
+robot:
+  xml: ${oc.env:TRACKER_ROBOT_XML}
+  timestep: 0.005

@@ -1,0 +1,22 @@
+defaults:
+  - model: temporal_film
+  - backbone: frankenmotion
+  - benchmark: default
+  - _self_
+  - override hydra/job_logging: disabled
+  - override hydra/hydra_logging: disabled
+
+checkpoint: ???
+skeleton: ${oc.env:SKELETON_ASSET}
+prompts: data/task_prompts.npz
+tasks: null
+device: cuda
+threads: 4
+output: outputs/benchmark
+
+hydra:
+  job:
+    chdir: false
+  run:
+    dir: .
+  output_subdir: null

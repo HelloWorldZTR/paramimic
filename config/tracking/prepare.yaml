@@ -1,0 +1,8 @@
+# Export a flat SuperMimic tracking reference archive from retargeted G1 clips.
+defaults:
+  - common
+  - g1
+  - _self_
+
+index: ???
+output: datasets/tracking/train

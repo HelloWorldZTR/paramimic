@@ -1,0 +1,21 @@
+enabled: true
+optimizer: gauss_newton
+iterations: 500
+maximum_joint_change_rad: 0.35
+contact_threshold_m: 0.02
+command_weight: 100.0
+pose_weight: 1.0
+contact_weight: 2000.0
+ground_weight: 100000.0
+acceleration_weight: 0.1
+jerk_weight: 0.05
+acceleration_scale_rad_s2: 100.0
+jerk_scale_rad_s3: 3000.0
+
+native:
+  cxx: ${oc.env:CXX,c++}
+  eigen_include: ${oc.env:EIGEN_INCLUDE_DIR,null}
+  build_directory: outputs/retarget/native
+  gtol: 0.0000001
+  ftol: 0.000000000001
+  max_line_search_steps: 20

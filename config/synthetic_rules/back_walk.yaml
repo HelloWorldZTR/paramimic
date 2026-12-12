@@ -1,0 +1,3 @@
+defaults:
+  - walk
+  - _self_

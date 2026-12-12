@@ -1,0 +1,18 @@
+rules:
+  minimum_lateral_speed_m_s: 0.10
+  maximum_forward_speed_ratio: 0.50
+  minimum_event_displacement_m: 0.40
+  maximum_heading_change_rad: 0.35
+  maximum_forward_excursion_ratio: 0.35
+  maximum_reverse_fraction: 0.08
+  minimum_ankle_separation_m: -0.02
+  minimum_clip_frames: 20
+  maximum_clip_frames: 40
+  minimum_clip_travel_m: 0.25
+  minimum_opening_excursion_m: 0.12
+  maximum_endpoint_ankle_separation_m: 0.28
+  maximum_ankle_lift_m: 0.30
+  closure_prominence_m: 0.12
+  closure_distance_frames: 12
+  velocity_smoothing_frames: 9
+  maximum_gap_frames: 11

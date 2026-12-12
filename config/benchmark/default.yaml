@@ -1,0 +1,4 @@
+commands: data/benchmark.jsonl
+seeds: [1928, 1938, 1948]
+ddim_steps: 50
+batch_size: 60

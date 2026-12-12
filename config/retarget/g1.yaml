@@ -1,0 +1,27 @@
+# Retarget a 20 Hz human motion clip to a 50 Hz Unitree G1 trajectory.
+defaults:
+  - ground: enabled
+  - pa: enabled
+  - _self_
+  - override hydra/job_logging: disabled
+  - override hydra/hydra_logging: disabled
+
+motion: ???
+skeleton: ${oc.env:SKELETON_ASSET}
+output: outputs/retarget/reference.npz
+task: null
+command: null
+# Uniform human-to-G1 height scale matching the training reference corpus.
+scale: 0.7536361217498779
+threads: 1
+
+robot:
+  gmr_xml: ${oc.env:GMR_ROBOT_XML}
+  collision_xml: ${oc.env:TRACKER_ROBOT_XML,null}
+
+hydra:
+  job:
+    chdir: false
+  run:
+    dir: .
+  output_subdir: null

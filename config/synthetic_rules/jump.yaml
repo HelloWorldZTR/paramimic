@@ -1,0 +1,25 @@
+rules:
+  flight_clearance_m: 0.06
+  contact_clearance_m: 0.035
+  minimum_flight_frames: 3
+  maximum_flight_frames: 24
+  maximum_foot_timing_difference_frames: 2
+  support_frames: 3
+  context_frames: 30
+  minimum_clip_frames: 24
+  maximum_clip_frames: 80
+  minimum_root_rise_m: 0.08
+  maximum_floor_height_difference_m: 0.035
+  maximum_support_foot_height_difference_m: 0.055
+  maximum_endpoint_root_height_difference_m: 0.15
+  maximum_heading_change_rad: 0.35
+  maximum_torso_tilt_rad: 0.65
+  maximum_foot_separation_change_m: 0.22
+  maximum_foot_forward_difference_m: 0.22
+  minimum_start_knee_angle_deg: 145
+  minimum_end_knee_angle_deg: 135
+  maximum_airborne_foot_height_difference_m: 0.15
+  maximum_landing_center_offset_m: 0.08
+  maximum_each_foot_landing_offset_m: 0.10
+  maximum_root_endpoint_offset_m: 0.10
+  maximum_root_horizontal_excursion_m: 0.15

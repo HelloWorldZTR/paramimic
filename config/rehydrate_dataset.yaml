@@ -1,0 +1,17 @@
+# Rebuild a local training bundle from AMASS recordings and clip annotations.
+defaults:
+  - override hydra/job_logging: disabled
+  - override hydra/hydra_logging: disabled
+
+annotations: data/annotations/real_cleaned.jsonl
+prompts: data/task_prompts.npz
+amass: ???
+skeleton: ${oc.env:SKELETON_ASSET}
+output: datasets/real_cleaned
+
+hydra:
+  job:
+    chdir: false
+  run:
+    dir: .
+  output_subdir: null

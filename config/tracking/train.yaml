@@ -1,0 +1,91 @@
+# Train the SuperMimic model-based Unitree G1 tracker.
+defaults:
+  - common
+  - g1
+  - termination
+  - _self_
+
+stage: train
+seed: 51001
+device: cuda:0
+references: datasets/tracking/train
+output: outputs/tracking/train
+# Keep the 216,000-step cosine LR horizon when stopping early at 100,000 steps.
+stop_after: 100000
+
+environment:
+  num_envs: 2000
+  nconmax: 128
+  njmax: 1024
+  episode_seconds: 10.0
+  start_probability: 0.35
+  observation_noise: true
+
+model_based:
+  steps: 216000
+  warmup: 40
+  update_every: 3
+  save_every: 2000
+  log_every: 10
+  compile: default
+  replay_capacity: 256
+  action_noise_std: 0.1
+  optimization:
+    world_model:
+      lr: 0.0002
+      weight_decay: 0.0
+    actor:
+      lr: 0.0002
+      weight_decay: 0.0
+    critic:
+      lr: 0.0002
+      weight_decay: 0.0
+  lr_schedule:
+    final_ratio: 0.03
+    decay_fraction: 0.78125
+  world_model_hidden: [2048, 2048, 2048]
+  policy_hidden: [2048, 1024, 512, 256]
+  critic_hidden: [256, 128]
+  window: 8
+  world_model_batches: 4
+  world_model_batch_size: 256
+  horizon: 32
+  policy_batch_size: 128
+  critic_epochs: 5
+  critic_minibatches: 4
+
+reward_extension:
+  eef_weight: 1.5
+  eef_std_m: 0.15
+  foot_lock_weight: 0.5
+  foot_position_std_m: 0.05
+  foot_speed_std_m_s: 0.1
+  reference_ankle_height_contact_m: 0.08
+  reference_ankle_speed_contact_m_s: 0.2
+  lock_max_root_speed_z: 0.15
+  root_height_weight: 2.0
+  root_height_std_m: 0.12
+  root_velocity_weight: 1.0
+  root_velocity_std_m_s: 0.6
+  foot_height_weight: 3.0
+  foot_height_std_m: 0.1
+  foot_velocity_weight: 0.5
+  foot_velocity_std_m_s: 0.6
+  phase_floor: 0.25
+  phase_root_vertical_speed_m_s: 0.6
+  phase_both_feet_height_m: 0.16
+  phase_swing_foot_height_m: 0.35
+  root_xy_position_weight: 2.0
+  root_xy_position_std_m: 0.15
+  root_xy_velocity_weight: 1.0
+  root_xy_velocity_std_m_s: 0.5
+  limb_phase_floor: 1.0
+  eef_phase_floor: 1.0
+  relative_foot_position_weight: 0.0
+  relative_foot_position_std_m: 0.15
+
+sampling:
+  task_weights:
+    kick: 2.0
+    jump: 1.0
+  phase_probability: 0.2

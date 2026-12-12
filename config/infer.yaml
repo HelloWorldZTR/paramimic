@@ -1,0 +1,28 @@
+# Generate a 20 Hz human motion clip from a trained ParaMimic adapter checkpoint.
+defaults:
+  - model: temporal_film
+  - backbone: frankenmotion
+  - _self_
+  - override hydra/job_logging: disabled
+  - override hydra/hydra_logging: disabled
+
+checkpoint: ???
+skeleton: ${oc.env:SKELETON_ASSET}
+prompts: data/task_prompts.npz
+task: ???
+command: ???
+frames: 60
+prompt_index: 0
+seed: 0
+ddim_steps: 50
+check_bounds: true
+device: cuda
+threads: 4
+output: outputs/infer/${task}.npz
+
+hydra:
+  job:
+    chdir: false
+  run:
+    dir: .
+  output_subdir: null

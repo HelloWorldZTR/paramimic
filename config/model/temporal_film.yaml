@@ -1,0 +1,5 @@
+# FiLM with zero-initialized depthwise temporal residuals (kernel 3).
+_target_: paramimic.models.temporal_film.WholeBodyTemporalFiLMControl
+condition_width: 128
+command_hidden_width: 256
+residual_hidden_widths: [384, 368]

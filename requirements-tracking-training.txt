@@ -1,0 +1,5 @@
+-r requirements-tracking.txt
+mjlab==1.1.1
+mujoco-warp==3.5.0
+warp-lang==1.12.0
+torch==2.7.0

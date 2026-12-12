@@ -1,0 +1,11 @@
+# Roll out an exported TorchScript actor on one G1 reference in MuJoCo.
+defaults:
+  - common
+  - g1
+  - termination
+  - _self_
+
+stage: track
+actor: ???
+reference: ???
+output: outputs/tracking/rollout

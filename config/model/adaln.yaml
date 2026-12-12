@@ -1,0 +1,5 @@
+# Per-frame adaptive LayerNorm, with no temporal mixing or residual gate.
+_target_: paramimic.models.adaln.WholeBodyAdaLNControl
+condition_width: 128
+command_hidden_width: 256
+residual_hidden_widths: [384, 368]

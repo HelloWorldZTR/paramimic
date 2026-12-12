@@ -1,0 +1,43 @@
+# Fill missing command bins with rollouts from the frozen FrankenMotion backbone.
+defaults:
+  - backbone: frankenmotion
+  - synthetic_rules@policies.back_walk: back_walk
+  - synthetic_rules@policies.bow: bow
+  - synthetic_rules@policies.jog: jog
+  - synthetic_rules@policies.jump: jump
+  - synthetic_rules@policies.kick: kick
+  - synthetic_rules@policies.march: march
+  - synthetic_rules@policies.reach: reach
+  - synthetic_rules@policies.sidestep: sidestep
+  - synthetic_rules@policies.turn: turn
+  - synthetic_rules@policies.walk: walk
+  - _self_
+  - override hydra/job_logging: disabled
+  - override hydra/hydra_logging: disabled
+
+tasks: [strike, wave, turn, sidestep, back_walk, kick, jump, walk, squat, bow, march, jog, reach]
+skeleton: ${oc.env:SKELETON_ASSET}
+prompts: data/task_prompts.npz
+train_dataset: datasets/real_cleaned
+output: datasets/synthetic
+seed: 20261022
+device: cuda
+threads: 4
+
+generation:
+  frames: 120
+  ddim_steps: 50
+  batch_size: 8
+  max_rollouts_per_task: 600
+  max_clips_per_rollout: 3
+
+bins:
+  count: 10
+  target: 10
+
+hydra:
+  job:
+    chdir: false
+  run:
+    dir: .
+  output_subdir: null

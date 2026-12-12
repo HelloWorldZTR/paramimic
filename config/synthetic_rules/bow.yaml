@@ -1,0 +1,7 @@
+rules:
+  minimum_angle_rad: 0.10
+  maximum_angle_rad: 1.75
+  upright_angle_rad: 0.18
+  maximum_root_excursion_m: 0.15
+  maximum_foot_excursion_m: 0.12
+  maximum_pelvis_drop_m: 0.20

@@ -1,0 +1,6 @@
+# Per-frame state queries read task/value tokens before the residual MLP.
+_target_: paramimic.models.cross_attention.WholeBodyCrossAttentionMLPControl
+condition_width: 128
+command_hidden_width: 256
+residual_hidden_widths: [368, 320]
+attention_heads: 4

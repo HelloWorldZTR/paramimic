@@ -1,0 +1,55 @@
+# Supervised training on precomputed motion and text tensors.
+defaults:
+  - model: temporal_film
+  - backbone: frankenmotion
+  - benchmark: default
+  - _self_
+  - experiment: temporal_film
+
+seed: 20261031
+run_name: training
+output: outputs/${run_name}
+device: cuda
+threads: 4
+resume: false
+initial: null
+stop_after: null
+checkpoint_every: 1000
+log_every: 100
+
+tasks: [strike, wave, turn, sidestep, back_walk, kick, jump, walk, squat, bow, march, jog, reach]
+data:
+  roots:
+    - ${oc.env:PORTABLE_DATASET,datasets/real_cleaned}
+    - ${oc.env:SYNTHETIC_DATASET,datasets/synthetic}
+  assets:
+    skeleton: ${oc.env:SKELETON_ASSET}
+
+stage:
+  eval_every: 5000
+  steps: 70000
+  batch_size: 28
+  learning_rate: 0.0001
+  weight_decay: 0.000001
+  clip: 2.0
+
+loss:
+  _target_: paramimic.training.losses.MotionControlLoss
+  reconstruction: 0.1
+  root_feature_weight: 5.0
+  command_weight: 0.5
+  speed_weight: 0.1
+  yaw_weight: 0.1
+
+scheduler:
+  _target_: paramimic.training.lr_schedule.WarmupCosineLR
+  warmup_ratio: 0.02
+  warmup_steps: null
+  min_lr_ratio: 0.1
+
+hydra:
+  job:
+    chdir: false
+  run:
+    dir: ${output}
+  output_subdir: null

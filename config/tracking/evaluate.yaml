@@ -1,0 +1,12 @@
+# Batch-evaluate an exported TorchScript actor across a JSONL reference index.
+defaults:
+  - common
+  - g1
+  - termination
+  - _self_
+
+stage: evaluate
+actor: ???
+index: ???
+save_rollouts: false
+output: outputs/tracking/evaluation

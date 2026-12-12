@@ -1,0 +1,8 @@
+enabled: true
+margin_m: 0.001
+ik_attempts: 10
+ik_tolerance_m: 0.00001
+ik_projection_iterations: 50
+ik_projection_tolerance_m: 0.0000001
+projection_iterations: 20
+tolerance_m: 0.000002
